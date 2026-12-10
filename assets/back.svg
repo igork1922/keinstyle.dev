@@ -1,0 +1,441 @@
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 700" fill="none" class="hero-visual" aria-hidden="true">
+     <defs>
+         <linearGradient id="hill1" x1="0" y1="0" x2="0.8" y2="1">
+             <stop offset="0%" stop-color="var(--hill1-start)" />
+             <stop offset="100%" stop-color="var(--hill1-end)" />
+         </linearGradient>
+
+         <linearGradient id="hill2" x1="0" y1="0" x2="1" y2="1">
+             <stop offset="0%" stop-color="var(--hill2-start)" />
+             <stop offset="100%" stop-color="var(--hill2-end)" />
+         </linearGradient>
+
+         <linearGradient id="hill3" x1="0" y1="0" x2="1" y2="0">
+             <stop offset="0%" stop-color="var(--hill3-start)" />
+             <stop offset="100%" stop-color="var(--hill3-end)" />
+         </linearGradient>
+
+         <radialGradient id="sun">
+             <stop offset="0%" stop-color="#e80000" stop-opacity=".20" />
+             <stop offset="100%" stop-color="#e80000" stop-opacity="0" />
+         </radialGradient>
+
+         <radialGradient id="moonGlow">
+             <stop offset="0%" stop-color="#dce8ff" stop-opacity=".24" />
+             <stop offset="100%" stop-color="#dce8ff" stop-opacity="0" />
+         </radialGradient>
+     </defs>
+     <style>
+         /* ==========================
+              DAY THEME
+            ========================== */
+
+         .hero-visual {
+             --hill1-start: rgb(246 246 246);
+             --hill1-end: rgb(227 227 227);
+
+             --hill2-start: rgb(233 233 233);
+             --hill2-end: rgb(201 201 201);
+
+             --hill3-start: rgb(213 213 213);
+             --hill3-end: rgb(200 200 200);
+
+             --cloud-color: #f0f0f0;
+             --moon-color: #e7ecf5;
+             --star-color: #fff;
+
+             overflow: hidden;
+         }
+
+         .clouds {
+             fill: var(--cloud-color);
+             transition: fill 2s ease;
+         }
+
+         /* ==========================
+              NIGHT THEME
+            ========================== */
+
+         html[data-theme="dark"] .hero-visual {
+             --hill1-start: #424957;
+             --hill1-end: #343c49;
+
+             --hill2-start: #303846;
+             --hill2-end: #252d3a;
+
+             --hill3-start: #222a36;
+             --hill3-end: #171e29;
+
+             --cloud-color: #647083;
+             --moon-color: #e8edf7;
+             --star-color: #e8edf7;
+         }
+
+         /* Sun goes below the horizon */
+
+         .sun-scene {
+             transition:
+                 transform 2.5s ease-in-out,
+                 opacity 2s ease-in-out;
+         }
+
+         html[data-theme="dark"] .sun-scene {
+             transform: translateY(520px);
+             opacity: 0;
+         }
+
+         /* Moon rises */
+
+         .moon-scene {
+             opacity: 0;
+             transform: translateY(180px);
+             transition:
+                 transform 2.5s ease-in-out,
+                 opacity 2s ease-in-out;
+         }
+
+         html[data-theme="dark"] .moon-scene {
+             opacity: 1;
+             transform: translateY(0);
+         }
+
+         /* Stars appear */
+
+         .stars {
+             opacity: 0;
+             transition: opacity 2.5s ease;
+         }
+
+         html[data-theme="dark"] .stars {
+             opacity: 1;
+         }
+
+         .star {
+             fill: var(--star-color);
+             transform-box: fill-box;
+             transform-origin: center;
+             animation: twinkle 3s ease-in-out infinite alternate;
+         }
+
+         .star:nth-child(2n) {
+             animation-delay: -1s;
+             animation-duration: 4s;
+         }
+
+         .star:nth-child(3n) {
+             animation-delay: -2s;
+             animation-duration: 5s;
+         }
+
+         @keyframes twinkle {
+             from {
+                 opacity: .3;
+                 transform: scale(.8);
+             }
+
+             to {
+                 opacity: 1;
+                 transform: scale(1.15);
+             }
+         }
+
+         /* Reduced motion */
+
+         @media (prefers-reduced-motion: reduce) {
+
+             .sun-scene,
+             .moon-scene,
+             .stars,
+             .clouds {
+                 transition: none !important;
+             }
+         }
+
+         .cloud {
+             transform-box: fill-box;
+             transform-origin: center;
+             will-change: transform;
+         }
+
+         .cloud-one {
+             animation: cloudMove 24s ease-in-out infinite alternate;
+         }
+
+         .cloud-two {
+             animation: cloudMove 32s ease-in-out infinite alternate-reverse;
+         }
+
+         .cloud-three {
+             animation: cloudMove 28s ease-in-out infinite alternate;
+         }
+
+         .hill {
+             transform-box: fill-box;
+             transform-origin: center;
+         }
+
+         .hill-back {
+             animation: floatBack 13s ease-in-out infinite alternate;
+         }
+
+         .hill-mid {
+             animation: floatMid 10s ease-in-out infinite alternate;
+         }
+
+         .hill-front {
+             animation: floatFront 16s ease-in-out infinite alternate;
+         }
+
+         .contour-line {
+             animation: contourFlow linear infinite;
+             will-change: stroke-dashoffset;
+         }
+
+         .contour-line:nth-child(1) {
+             animation-duration: 27s;
+         }
+
+         .contour-line:nth-child(2) {
+             animation-duration: 36s;
+             animation-delay: -12s;
+         }
+
+         .contour-line:nth-child(3) {
+             animation-duration: 31s;
+             animation-direction: reverse;
+             animation-delay: -7s;
+         }
+
+         .contour-line:nth-child(4) {
+             animation-duration: 42s;
+             animation-delay: -20s;
+         }
+
+         .contour-line:nth-child(5) {
+             animation-duration: 33s;
+             animation-direction: reverse;
+             animation-delay: -15s;
+         }
+
+         .sun-circle {
+             animation: sunPulse 8s ease-in-out infinite alternate;
+             transform-box: fill-box;
+             transform-origin: center;
+         }
+
+         @keyframes cloudMove {
+             from {
+                 transform: translateX(-18px);
+             }
+
+             to {
+                 transform: translateX(25px);
+             }
+         }
+
+         @keyframes birdFly {
+             from {
+                 transform: translate(0, 0);
+             }
+
+             to {
+                 transform: translate(35px, -12px);
+             }
+         }
+
+         @keyframes wingFlap {
+             from {
+                 transform: scaleY(1);
+             }
+
+             to {
+                 transform: scaleY(.65);
+             }
+         }
+
+         @keyframes floatBack {
+             from {
+                 transform: translateY(0);
+             }
+
+             to {
+                 transform: translateY(-13px);
+             }
+         }
+
+         @keyframes floatMid {
+             from {
+                 transform: translateY(0);
+             }
+
+             to {
+                 transform: translateY(9px);
+             }
+         }
+
+         @keyframes floatFront {
+             from {
+                 transform: translateY(0);
+             }
+
+             to {
+                 transform: translateY(-5px);
+             }
+         }
+
+         @keyframes contourFlow {
+             from {
+                 stroke-dashoffset: 0;
+             }
+
+             to {
+                 stroke-dashoffset: -180;
+             }
+         }
+
+         @keyframes sunPulse {
+             from {
+                 transform: scale(.96);
+             }
+
+             to {
+                 transform: scale(1.05);
+             }
+         }
+
+         @media (prefers-reduced-motion: reduce) {
+
+             *,
+             *::before,
+             *::after {
+                 animation: none !important;
+             }
+         }
+     </style>
+
+     <!-- Sun -->
+     <g class="sun-scene">
+         <g class="sun-circle">
+             <circle cx="1120" cy="210" r="115" fill="url(#sun)" />
+             <circle cx="1120" cy="210" r="36" fill="#e8ebef" opacity=".8" />
+             <circle cx="1120" cy="210" r="28" fill="#fbfcfe" />
+         </g>
+     </g>
+
+     <!-- Moon -->
+     <g class="moon-scene">
+
+         <!-- Moon glow -->
+         <circle cx="1120" cy="210" r="150" fill="url(#moonGlow)" />
+
+         <!-- Moon body -->
+         <circle cx="1120" cy="210" r="32" fill="var(--moon-color)" />
+
+         <!-- Moon craters -->
+         <circle cx="1108" cy="199" r="5" fill="#aebbd0" opacity=".25" />
+
+         <circle cx="1134" cy="218" r="7" fill="#aebbd0" opacity=".2" />
+
+         <circle cx="1120" cy="230" r="3" fill="#aebbd0" opacity=".3" />
+
+     </g>
+
+     <!-- Animated clouds -->
+     <g class="clouds" opacity=".9">
+         <g class="cloud cloud-one">
+             <path d="M170 245
+                  C160 232 168 214 184 207
+                  C190 185 214 176 235 185
+                  C246 158 280 153 300 174
+                  C318 169 339 179 345 196
+                  C366 198 378 218 367 235
+                  C362 245 348 250 333 250
+                  C315 259 292 253 278 248
+                  C255 259 229 252 215 247
+                  C195 254 178 252 170 245 Z"></path>
+         </g>
+
+         <g class="cloud cloud-two">
+             <path d="M780 190
+                    C770 178 778 161 793 154
+                    C801 134 824 128 843 139
+                    C853 115 884 108 904 125
+                    C923 119 944 130 950 147
+                    C973 149 986 166 978 181
+                    C972 193 957 196 942 194
+                    C923 202 903 195 890 190
+                    C871 201 848 196 834 190
+                    C814 198 791 198 780 190 Z"></path>
+         </g>
+
+         <g class="cloud cloud-three">
+             <path d="M1190 300
+                    C1180 288 1188 270 1204 263
+                    C1211 243 1235 237 1253 248
+                    C1264 224 1292 218 1312 236
+                    C1331 230 1353 241 1359 258
+                    C1380 261 1391 279 1381 293
+                    C1374 304 1359 307 1344 304
+                    C1325 312 1304 306 1291 300
+                    C1272 311 1249 306 1235 300
+                    C1217 308 1200 307 1190 300 Z"></path>
+         </g>
+     </g>
+
+     <!-- Night sky stars -->
+     <g class="stars">
+
+         <circle class="star" cx="180" cy="115" r="2" />
+         <circle class="star" cx="280" cy="180" r="1.5" />
+         <circle class="star" cx="390" cy="90" r="2" />
+         <circle class="star" cx="480" cy="155" r="1.5" />
+         <circle class="star" cx="600" cy="75" r="2" />
+
+         <circle class="star" cx="700" cy="125" r="1.5" />
+         <circle class="star" cx="830" cy="75" r="2" />
+         <circle class="star" cx="950" cy="110" r="1.5" />
+         <circle class="star" cx="1030" cy="65" r="2" />
+
+         <circle class="star" cx="1250" cy="100" r="1.5" />
+         <circle class="star" cx="1350" cy="165" r="2" />
+         <circle class="star" cx="1380" cy="75" r="1.5" />
+
+         <!-- Larger stars -->
+         <g fill="none" stroke="var(--star-color)" stroke-width="1" opacity=".7">
+
+             <path d="M520 240 V250 M515 245 H525" />
+             <path d="M890 105 V117 M884 111 H896" />
+             <path d="M1320 225 V237 M1314 231 H1326" />
+
+         </g>
+
+     </g>
+
+     <!-- Background landscape -->
+     <g class="hill hill-back">
+         <path d="M0 390
+                  C180 320 280 350 430 285
+                  C590 215 710 260 850 310
+                  C1030 370 1190 270 1440 310
+                  L1440 700 L0 700 Z" fill="url(#hill1)"></path>
+     </g>
+
+     <!-- Middle landscape -->
+     <g class="hill hill-mid">
+         <path d="M0 440
+                  C170 400 270 320 440 370
+                  C610 420 710 465 870 390
+                  C1030 315 1190 350 1440 400
+                  L1440 700 L0 700 Z" fill="url(#hill2)"></path>
+     </g>
+
+     <!-- Front landscape -->
+     <g class="hill hill-front">
+         <path d="M0 530
+                  C180 450 330 475 490 500
+                  C680 535 770 445 940 455
+                  C1120 470 1260 540 1440 485
+                  L1440 700 L0 700 Z" fill="url(#hill3)"></path>
+     </g>
+
+ </svg>
