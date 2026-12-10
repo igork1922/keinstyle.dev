@@ -1132,7 +1132,7 @@ body[data-theme="light"] .footnote {
 
 .quote-signoff small {
     color: var(--muted);
-    font: 11px "DM Mono", monospace;
+    font: 12px "DM Mono", monospace;
 }
 
 .case-modal {
@@ -1546,17 +1546,17 @@ body.modal-open {
     color: #2447a8;
 }
 
-.status-popular {
+.status-core {
     background: #171717;
     color: #fff;
 }
 
-.status-sale {
+.status-focus {
     background: #ffe0d7;
     color: #b82f12;
 }
 
-.status-action {
+.status-signature {
     background: #ffe9a8;
     color: #775900;
 }
@@ -1566,17 +1566,17 @@ body[data-theme="dark"] .status-new {
     color: #101934;
 }
 
-body[data-theme="dark"] .status-popular {
+body[data-theme="dark"] .status-core {
     background: #ff8a68;
     color: #171717;
 }
 
-body[data-theme="dark"] .status-sale {
+body[data-theme="dark"] .status-focus {
     background: #ffb39a;
     color: #4d1507;
 }
 
-body[data-theme="dark"] .status-action {
+body[data-theme="dark"] .status-signature {
     background: #ffd85a;
     color: #3d3000;
 }
@@ -1661,9 +1661,11 @@ body[data-theme="dark"] .contact-box {
     display: block;
     margin-bottom: 5px;
     color: #cbd1c5;
-    font: 10px "DM Mono", monospace;
+    /* font: 10px "DM Mono", monospace; */
     letter-spacing: .05em;
-    text-transform: uppercase;
+    /* text-transform: uppercase; */
+    font-size: 14px;
+    font-weight: 500;
 }
 
 .contact-form input,
@@ -1720,7 +1722,7 @@ body[data-theme="light"] .contact-form textarea::placeholder {
     color: #999994;
 }
 
-.contact-form .btn {
+/* .contact-form .btn {
     width: 100%;
     border: 0;
     background: var(--text);
@@ -1734,11 +1736,11 @@ body[data-theme="light"] .contact-form textarea::placeholder {
     transform: none;
     background: var(--accent);
     color: #fff;
-}
+} */
 
-body[data-theme="dark"] .contact-form .btn:hover {
+/* body[data-theme="dark"] .contact-form .btn:hover {
     color: #171717;
-}
+} */
 
 .contact-form .btn:disabled {
     transform: none;
@@ -1749,7 +1751,7 @@ body[data-theme="dark"] .contact-form .btn:hover {
 .contact-form .footnote {
     margin: 0;
     color: var(--muted);
-    font-size: 10px;
+    font-size: 12px;
     text-align: center;
 }
 
@@ -1800,7 +1802,7 @@ body[data-theme="light"] .footer {
 .footer small,
 .footer-links {
     color: #aaa;
-    font: 10px "DM Mono", monospace;
+    font: 12px "DM Mono", monospace;
 }
 
 body[data-theme="light"] .footer small,

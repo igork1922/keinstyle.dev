@@ -761,9 +761,26 @@
             <p class="section-intro">Whether you need an extra pair of experienced hands or someone to own a technical challenge, I can step in where it matters.</p>
         </div>
         <div class="services">
-          <article class="service"><span class="service-num">01 / DEVELOPMENT</span><h3>Custom web development</h3><p>Tailored features, theme work, integrations and backend logic — built around the project, not around a pile of unnecessary plugins.</p><div class="mini">PHP · JavaScript · React · APIs</div></article>
-          <article class="service"><span class="service-num">02 / ECOMMERCE</span><h3>eCommerce engineering</h3><p>Store customisation, storefront improvements, product data, business rules and integrations for demanding online shops.</p><div class="mini">WooCommerce · Shopware 6</div></article>
-          <article class="service"><span class="service-num">03 / PARTNERSHIP</span><h3>Ongoing technical support</h3><p>Reliable support for existing projects: debugging, maintenance, performance improvements and development capacity when your team needs it.</p><div class="mini">Agency support · Maintenance</div></article>
+            <article class="service">
+                <span class="service-num">01 / DEVELOPMENT</span>
+                <h3>Custom web development</h3>
+                <p>Tailored features, theme work, integrations and backend logic — built around the project, not around a pile of unnecessary plugins.</p>
+                <div class="mini">PHP / JavaScript / React / APIs</div>
+            </article>
+
+            <article class="service">
+                <span class="service-num">02 / ECOMMERCE</span>
+                <h3>eCommerce engineering</h3>
+                <p>Store customisation, storefront improvements, product data, business rules and integrations for demanding online shops.</p>
+                <div class="mini">WooCommerce / Shopware 6</div>
+            </article>
+            
+            <article class="service">
+                <span class="service-num">03 / PARTNERSHIP</span>
+                <h3>Ongoing technical support</h3>
+                <p>Reliable support for existing projects: debugging, maintenance, performance improvements and development capacity when your team needs it.</p>
+                <div class="mini">Agency support / Maintenance</div>
+            </article>
         </div>
       </div>
     </section>
@@ -797,23 +814,30 @@
                     modern websites and online stores.</p>
             </div>
             <div class="stack-grid">
-                <div class="stack-item"><strong>PHP</strong><span>BACKEND DEVELOPMENT</span></div>
-                <div class="stack-item"><strong>JavaScript</strong><span>INTERACTIVITY & LOGIC</span></div>
+                <div class="stack-item stack-item-featured">
+                    <span class="status-badge status-new">NEW</span>
+                    <strong>AI integration</strong>
+                    <span>CONNECTED WORKFLOWS</span>
+                </div>
+                <div class="stack-item stack-item-featured">
+                    <span class="status-badge status-new">NEW</span>
+                    <strong>AI support</strong>
+                    <span>ASSISTED DEVELOPMENT</span>
+                </div>
+
+                <div class="stack-item"><span class="status-badge status-core">CORE</span><strong>PHP</strong><span>BACKEND DEVELOPMENT</span></div>
+                <div class="stack-item"><span class="status-badge status-core">CORE</span><strong>JavaScript</strong><span>INTERACTIVITY & LOGIC</span></div>
                 <div class="stack-item"><strong>React</strong><span>UI & COMPONENTS</span></div>
-                <div class="stack-item"><strong>HTML / CSS / SCSS</strong><span>FRONTEND</span></div>
-                <div class="stack-item"><strong>WordPress</strong><span>CMS & CUSTOM BUILDS</span></div>
-                <div class="stack-item"><strong>WooCommerce</strong><span>ONLINE STORES</span></div>
-                <div class="stack-item"><strong>Shopware 6</strong><span>eCOMMERCE PLATFORM</span></div>
+                <div class="stack-item"><span class="status-badge status-core">CORE</span><strong>HTML / CSS / SCSS</strong><span>FRONTEND</span></div>
+                <div class="stack-item"><span class="status-badge status-core">CORE</span><strong>WordPress</strong><span>CMS & CUSTOM BUILDS</span></div>
+                <div class="stack-item"><span class="status-badge status-core">CORE</span><strong>WooCommerce</strong><span>ONLINE STORES</span></div>
+                <div class="stack-item"><span class="status-badge status-core">CORE</span><strong>Shopware 6</strong><span>eCOMMERCE PLATFORM</span></div>
                 <div class="stack-item"><strong>Docker & Databases</strong><span>DEVELOPMENT WORKFLOW</span></div>
-                <div class="stack-item stack-item-featured"><span class="status-badge status-new">NEW</span><strong>AI
-                        integration</strong><span>CONNECTED WORKFLOWS</span></div>
-                <div class="stack-item stack-item-featured"><span
-                        class="status-badge status-popular">POPULAR</span><strong>AI support</strong><span>ASSISTED
-                        DEVELOPMENT</span></div>
+               
                 <div class="stack-item"><span
-                        class="status-badge status-action">ACTION</span><strong>Automation</strong><span>PRACTICAL
+                        class="status-badge status-signature">SIGNATURE</span><strong>Automation</strong><span>PRACTICAL
                         WORKFLOWS</span></div>
-                <div class="stack-item"><span class="status-badge status-sale">SALE</span><strong>Technical
+                <div class="stack-item"><span class="status-badge status-signature">SIGNATURE</span><strong>Technical
                         audit</strong><span>PROJECT HEALTH CHECK</span></div>
             </div>
         </div>
@@ -1004,18 +1028,15 @@
 
           <div class="conversation-info">
             <a class="btn btn-primary conversation-cta" href="#contact">Schedule a conversation</a>
-
             <div class="conversation-person">
-              <div class="conversation-avatar" aria-hidden="true">IK</div>
+              <!-- <div class="conversation-avatar" aria-hidden="true">IK</div> -->
               <div>
                 <strong>Igor Kolesny</strong>
                 <span>You speak directly with me.</span>
               </div>
             </div>
           </div>
-
         </div>
-        
       </div>
     </section>
 
@@ -2569,7 +2590,7 @@
                       <div><label for="contact-message">What do you need help with?</label><textarea id="contact-message"
                               name="message" required maxlength="10000"
                               placeholder="A few details about your project..."></textarea></div>
-                      <button class="btn btn-primary" type="submit">Send inquiry <span aria-hidden="true">↗</span></button>
+                      <button class="btn btn-primary" type="submit">Send inquiry</button>
                       <p class="footnote">Direct contact. No sales funnel.</p>
                   </form>
               </div>
@@ -2584,12 +2605,9 @@
           <p>Add me where you already spend time. It is the easiest way to keep in touch, follow the work and never lose the thread.</p>
         </div>
         <nav class="socials-links" aria-label="Social profiles">
-          <a href="#" target="_blank" rel="noopener noreferrer"><span>01</span><strong>Telegram</strong><b aria-hidden="true">↗</b></a>
-          <a href="#" target="_blank" rel="noopener noreferrer"><span>02</span><strong>Instagram</strong><b aria-hidden="true">↗</b></a>
-          <a href="#" target="_blank" rel="noopener noreferrer"><span>03</span><strong>TikTok</strong><b aria-hidden="true">↗</b></a>
-          <a href="#" target="_blank" rel="noopener noreferrer"><span>04</span><strong>YouTube</strong><b aria-hidden="true">↗</b></a>
-          <a href="#" target="_blank" rel="noopener noreferrer"><span>05</span><strong>GitHub</strong><b aria-hidden="true">↗</b></a>
-          <a href="mailto:hello@keinstyle.dev"><span>06</span><strong>Email</strong><b aria-hidden="true">↗</b></a>
+          <a href="https://t.me/kolesny_igor" target="_blank" rel="noopener noreferrer"><span>01</span><strong>Telegram</strong><b aria-hidden="true">↗</b></a>
+          <a href="https://www.instagram.com/_keinstyle_/" target="_blank" rel="noopener noreferrer"><span>02</span><strong>Instagram</strong><b aria-hidden="true">↗</b></a>
+          <a href="mailto:info@keinstyle.dev"><span>06</span><strong>Email</strong><b aria-hidden="true">↗</b></a>
         </nav>
       </div>
     </section>
@@ -2597,11 +2615,11 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <a class="brand" href="#home"><span>kein<span style="color:var(--accent)">style</span><span style="font-weight:500;color:#8d9586">.dev</span></span></a><small>INDEPENDENT DEVELOPMENT PARTNER · © <span id="year">2026</span> KEINSTYLE</small><div class="footer-links"><a href="#home">Back to top ↑</a><a href="mailto:hello@keinstyle.dev">Email ↗</a></div>
+      <a class="brand" href="#home"><span>kein<span style="color:var(--accent)">style</span><span style="font-weight:500;color:#8d9586">.dev</span></span></a><small>INDEPENDENT DEVELOPMENT PARTNER © <span id="year">2026</span> KEINSTYLE</small><div class="footer-links"><a href="#home">Back to top</a><a href="mailto:info@keinstyle.dev">Email</a></div>
     </div>
   </footer>
 
-  <div class="case-modal" id="case-modal" role="dialog" aria-modal="true" aria-labelledby="case-modal-title" aria-hidden="true">
+  <!-- <div class="case-modal" id="case-modal" role="dialog" aria-modal="true" aria-labelledby="case-modal-title" aria-hidden="true">
     <div class="case-modal-backdrop" data-modal-close></div>
     <div class="case-modal-panel" role="document">
       <button class="case-modal-close" type="button" aria-label="Close case study" data-modal-close>
@@ -2615,7 +2633,7 @@
         <p class="case-modal-stack"><span>Stack</span><strong id="case-modal-stack"></strong></p>
       </div>
     </div>
-  </div>
+  </div> -->
 
   <script>
     const themeToggle = document.getElementById('theme-toggle');
