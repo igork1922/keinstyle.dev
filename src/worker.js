@@ -1,6 +1,6 @@
 // Замена contact.php: обработчик формы на Cloudflare Workers.
-const FROM = { email: 'hello@keinstyle.dev', name: 'KeinStyle' };
-const DEFAULT_TO = 'hello@keinstyle.dev';
+const FROM = { email: 'info@keinstyle.dev', name: 'KeinStyle' };
+const DEFAULT_TO = 'info@keinstyle.dev';
 
 function respond(status, success, message, headers = {}) {
   return new Response(JSON.stringify({ success, message }), {
