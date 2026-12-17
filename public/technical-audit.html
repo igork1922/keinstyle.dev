@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <link rel="canonical" href="https://keinstyle.dev/technical-audit">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f7f5" />
+  <meta name="description" content="Independent technical audit of your website or web shop: performance, code quality, security basics and a prioritised action plan to speed up and optimise the project." />
+  <title>Technical Audit — Website Performance, Code &amp; Security Review</title>
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="KeinStyle" />
+  <meta property="og:title" content="Technical Audit — Website Performance, Code &amp; Security Review" />
+  <meta property="og:description" content="Independent technical audit of your website or web shop: performance, code quality, security basics and a prioritised action plan to speed up and optimise the project." />
+  <meta property="og:url" content="https://keinstyle.dev/technical-audit" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/dm-mono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('keinstyle-theme'); } catch (e) {}
+      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var theme = saved === 'light' || saved === 'dark' ? saved : (prefersDark ? 'dark' : 'light');
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261209">
+  <link rel="stylesheet" href="/assets/css/pages.css?v=20261215">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://keinstyle.dev/#website", "url": "https://keinstyle.dev/", "name": "KeinStyle", "inLanguage": "en", "publisher": {"@id": "https://keinstyle.dev/#person"}}, {"@type": "Person", "@id": "https://keinstyle.dev/#person", "name": "Igor Kolesny", "url": "https://keinstyle.dev/", "email": "info@keinstyle.dev", "jobTitle": "Independent development partner", "worksFor": {"@type": "Organization", "name": "KeinStyle", "url": "https://keinstyle.dev/"}, "knowsAbout": ["AI APIs", "AI-assisted workflows", "Access control", "Astro", "CI basics", "CSS", "CSS Grid / Flexbox", "Code review", "Composer", "Core Web Vitals", "Cron & queues", "Docker", "Docker Compose", "Figma designs", "Git", "HTML", "HTML / CSS / SCSS", "JavaScript", "LLM models", "Lighthouse / PageSpeed", "Linux", "Logging & monitoring", "MySQL", "MySQL / MariaDB", "Nginx / Apache", "PHP", "Query profiling", "REST API", "React", "SCSS", "Security checks", "Server logs", "Shopware 6", "Symfony", "Twig", "Vector search", "Vite", "Vite / Sass CLI", "Vue", "Vue (Admin)", "Webhooks", "WooCommerce", "WordPress"], "sameAs": ["https://t.me/kolesny_igor", "https://www.instagram.com/_keinstyle_/"]}, {"@type": "BreadcrumbList", "@id": "https://keinstyle.dev/technical-audit#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KeinStyle", "item": "https://keinstyle.dev/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://keinstyle.dev/#services"}, {"@type": "ListItem", "position": 3, "name": "Technical audit", "item": "https://keinstyle.dev/technical-audit"}]}, {"@type": "WebPage", "@id": "https://keinstyle.dev/technical-audit#webpage", "url": "https://keinstyle.dev/technical-audit", "name": "Technical Audit — Website Performance, Code & Security Review", "description": "Independent technical audit of your website or web shop: performance, code quality, security basics and a prioritised action plan to speed up and optimise the project.", "inLanguage": "en", "isPartOf": {"@id": "https://keinstyle.dev/#website"}, "breadcrumb": {"@id": "https://keinstyle.dev/technical-audit#breadcrumb"}, "about": {"@id": "https://keinstyle.dev/technical-audit#service"}, "mainEntity": {"@id": "https://keinstyle.dev/technical-audit#service"}, "dateModified": "2026-12-17", "author": {"@id": "https://keinstyle.dev/#person"}}, {"@type": "Service", "@id": "https://keinstyle.dev/technical-audit#service", "name": "Technical Audit", "serviceType": "Technical audit", "description": "A technical audit is an independent review of a website's performance, code, database, security basics and hosting. I deliver a written, prioritised plan, and can implement the speed-up and optimisation work afterwards.", "url": "https://keinstyle.dev/technical-audit", "areaServed": [{"@type": "Place", "name": "Europe"}, {"@type": "Place", "name": "Worldwide"}], "provider": {"@id": "https://keinstyle.dev/#person"}, "audience": {"@type": "Audience", "audienceType": "Web agencies and businesses"}, "keywords": "Lighthouse / PageSpeed, Core Web Vitals, Query profiling, Server logs, PHP, MySQL, Docker, Security checks", "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Technical audit services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Performance review", "description": "Core Web Vitals, server response time, asset weight, caching and third-party scripts — measured, not guessed."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Code & architecture", "description": "Structure, dependencies, custom code, plugin and theme quality, and where complexity is hiding."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Database & queries", "description": "Slow queries, bloated tables, autoloaded data, missing indexes and background jobs that waste resources."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Security hygiene", "description": "Outdated components, exposed files, weak configuration, input handling and admin access."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Hosting & infrastructure", "description": "Server setup, PHP version, caching layers, CDN, backups and deployment practice."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Action plan", "description": "A written report with findings ranked by impact and effort, so your team knows what to do first."}}]}}, {"@type": "FAQPage", "@id": "https://keinstyle.dev/technical-audit#faq", "isPartOf": {"@id": "https://keinstyle.dev/technical-audit#webpage"}, "mainEntity": [{"@type": "Question", "name": "How long does an audit take?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the size of the project. After a short look I give a realistic timeframe before starting."}}, {"@type": "Question", "name": "Do you need access to production?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not. A staging copy or read-only access is safer and enough for most checks."}}, {"@type": "Question", "name": "Will the audit change anything on the site?", "acceptedAnswer": {"@type": "Answer", "text": "No. The audit only observes and reports. Changes happen afterwards, if you decide to proceed."}}, {"@type": "Question", "name": "Can you also implement the fixes?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — or I hand over the prioritised plan to your own team or agency."}}]}]}</script>
+</head>
+<body data-theme="light">
+  <script>document.body.dataset.theme = document.documentElement.dataset.theme || 'light';</script>
+
+  <header class="wrap nav">
+    <a class="brand" href="/" aria-label="KeinStyle home">
+      <div class="brand-mark"><svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" class="site-logo"> <style> .site-logo { --logo-accent: var(--accent); } </style> <path d="M34 17C34 26.3888 26.3888 34 17 34C7.61116 34 0 26.3888 0 17C0 7.61116 7.61116 0 17 0C26.3888 0 34 7.61116 34 17Z" fill="var(--logo-accent)"/> <path d="M17.6925 3.63544C17.6925 3.06178 18.1587 2.59241 18.7305 2.63761C24.0134 3.05518 28.4593 6.63357 30.3682 11.5824C30.6161 12.2251 30.1182 12.8848 29.4294 12.8848H26.2792C25.7056 12.8848 25.2405 12.4197 25.2405 11.8461V7.77735C25.2405 7.39557 24.931 7.08607 24.5492 7.08607C24.1674 7.08607 23.858 7.39557 23.858 7.77735V13.2303C23.858 13.804 24.323 14.269 24.8966 14.269H30.2566C30.7584 14.269 31.1924 14.6274 31.2539 15.1255C31.3296 15.739 31.3686 16.3647 31.3686 17C31.3686 24.5867 25.799 30.8034 18.731 31.3623C18.1592 31.4076 17.6925 30.9382 17.6925 30.3646V22.341C17.6925 21.7673 18.1575 21.3023 18.7312 21.3023H22.8147C23.3883 21.3023 23.8534 21.7673 23.8534 22.341V26.3723C23.8534 26.7541 24.1628 27.0636 24.5446 27.0636C24.9264 27.0636 25.2359 26.7541 25.2359 26.3723V21.3046C25.2359 21.3033 25.2369 21.3023 25.2382 21.3023C25.2395 21.3023 25.2405 21.3012 25.2405 21.3V20.6102C25.2405 20.2279 24.9306 19.9181 24.5484 19.9181H18.7312C18.1575 19.9181 17.6925 19.453 17.6925 18.8794V3.63544Z" fill="white"/> <path d="M16.2729 30.3646C16.2729 30.9382 15.8071 31.4076 15.2353 31.3624C13.6014 31.2333 12.0476 30.8018 10.6241 30.121C10.279 29.956 10.0701 29.6013 10.0701 29.2187V22.341C10.0701 21.7673 10.5351 21.3023 11.1088 21.3023H15.2342C15.8079 21.3023 16.2729 21.7673 16.2729 22.341V30.3646Z" fill="white"/> <path d="M16.2729 18.8794C16.2729 19.4531 15.8079 19.9181 15.2342 19.9181H9.72623C9.15257 19.9181 8.68753 20.3831 8.68753 20.9568V26.9862C8.68753 27.8276 7.7517 28.2994 7.1403 27.7214C4.3512 25.0845 2.59674 21.258 2.59674 17C2.59674 12.8512 4.41031 9.07114 7.12616 6.42894C7.73557 5.83606 8.68753 6.30465 8.68753 7.15488V13.5777C8.68753 13.9595 8.99703 14.269 9.37881 14.269C9.7606 14.269 10.0701 13.9595 10.0701 13.5777V5.03706C10.0701 4.63442 10.3018 4.26664 10.6699 4.10346C11.9417 3.53964 13.6527 2.89043 15.2379 2.67248C15.8062 2.59434 16.2729 3.06178 16.2729 3.63544V18.8794Z" fill="white"/> </svg></div>
+      <span>kein<span style="color:var(--accent)">style</span><span style="font-weight:500;color:#8d9586">.dev</span></span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation">
+      <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+
+    <nav class="nav-links" id="main-navigation" aria-label="Main navigation">
+      <ul class="main-menu">
+        <li><a href="/#services">Services</a></li>
+        <li><a href="/#cases">Cases</a></li>
+        <li><a href="/#perspective">Perspective</a></li>
+        <li><a href="/#stack">Expertise</a></li>
+        <li><a href="/#approach">Approach</a></li>
+        <li><a href="/#attitude">Attitude</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="theme-control" aria-label="Color theme">
+          <span class="sun" aria-hidden="true">☀</span>
+          <label class="theme-switch" title="Toggle light or dark theme">
+            <input id="theme-toggle" type="checkbox" role="switch" aria-label="Use dark theme">
+              <span class="theme-switch-track"></span>
+            </label>
+            <span class="moon" aria-hidden="true">☾</span>
+            <button class="theme-auto" id="theme-auto" type="button" aria-pressed="true" title="Follow device appearance">Auto</button>
+        </div>
+
+        <a class="nav-cta" href="/#contact">Let’s talk</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="menu-backdrop" id="menu-backdrop" aria-hidden="true"></div>
+
+  <main id="home" class="main" role="main">
+    <section class="page-hero">
+      <div class="wrap page-hero-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/#services">Services</a> / <span>Technical audit</span></nav>
+        <p class="pretitle">Signature / Technical audit</p>
+        <h1>A technical audit that ends in a clear plan.</h1>
+        <p class="lead">I look at how your site is built and how it actually behaves, then give you a prioritised list of what to fix, what to speed up and what to leave alone.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/#contact">Discuss a project</a>
+          <a class="btn btn-secondary" href="#what">What I can help with</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="summary" aria-label="Summary">
+      <div class="wrap">
+        <p class="pretitle">In short</p>
+        <p class="summary-text">A technical audit is an independent review of a website&#x27;s performance, code, database, security basics and hosting. I deliver a written, prioritised plan, and can implement the speed-up and optimisation work afterwards.</p>
+      </div>
+    </section>
+
+    <section class="services" id="what" aria-labelledby="what-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="pretitle">What I do</p>
+            <h2 id="what-title">Technical audit work,<br>end to end.</h2>
+          </div>
+          <p class="section-intro">Practical, well-scoped work with direct communication — from a single feature to ongoing development capacity.</p>
+        </div>
+        <div class="services-list">
+          <article class="service"><span class="service-num">01 / TECHNICAL AUDIT</span><h3>Performance review</h3><p>Core Web Vitals, server response time, asset weight, caching and third-party scripts — measured, not guessed.</p></article>
+          <article class="service"><span class="service-num">02 / TECHNICAL AUDIT</span><h3>Code &amp; architecture</h3><p>Structure, dependencies, custom code, plugin and theme quality, and where complexity is hiding.</p></article>
+          <article class="service"><span class="service-num">03 / TECHNICAL AUDIT</span><h3>Database &amp; queries</h3><p>Slow queries, bloated tables, autoloaded data, missing indexes and background jobs that waste resources.</p></article>
+          <article class="service"><span class="service-num">04 / TECHNICAL AUDIT</span><h3>Security hygiene</h3><p>Outdated components, exposed files, weak configuration, input handling and admin access.</p></article>
+          <article class="service"><span class="service-num">05 / TECHNICAL AUDIT</span><h3>Hosting &amp; infrastructure</h3><p>Server setup, PHP version, caching layers, CDN, backups and deployment practice.</p></article>
+          <article class="service"><span class="service-num">06 / TECHNICAL AUDIT</span><h3>Action plan</h3><p>A written report with findings ranked by impact and effort, so your team knows what to do first.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="attitude" aria-labelledby="fits-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="pretitle">When this fits</p>
+            <h2 id="fits-title">You probably need this if…</h2>
+          </div>
+        </div>
+        <ol class="attitude-list">
+          <li><span>01</span><div><h3>Your site feels slow and nobody knows exactly why.</h3></div></li>
+          <li><span>02</span><div><h3>You inherited a project and need to know its real condition.</h3></div></li>
+          <li><span>03</span><div><h3>You are planning a rebuild, migration or major upgrade.</h3></div></li>
+          <li><span>04</span><div><h3>You want an independent view before investing in more development.</h3></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="work" aria-labelledby="cases-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="pretitle">Selected work</p>
+            <h2 id="cases-title">Related work.</h2>
+          </div>
+          <p class="section-intro">Examples of similar projects I have worked on.</p>
+        </div>
+        <div class="work-grid">
+          <article class="case-card">
+            <div class="case-meta"><span class="case-main">Web Performance</span></div>
+            <h3>Website Performance Optimization</h3>
+            <p>Improving website performance through frontend optimization, efficient asset delivery, caching strategies, code improvements and server-side configuration. Achieving Lighthouse performance scores of up to 98–100 on an independently developed website.</p>
+            <div class="tags"><span class="tag">WordPress</span><span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">CSS</span><span class="tag">Cloudflare</span></div>
+            <a class="work-link" href="/technical-audit">Technical audit ↗</a>
+          </article>
+          <article class="case-card">
+            <div class="case-meta"><span class="case-main">PHP</span></div>
+            <h3>PHP Environment Upgrade</h3>
+            <p>Auditing hosting environments across multiple websites, identifying outdated PHP versions and preparing upgrades to supported versions while preserving existing functionality through backups and post-upgrade testing.</p>
+            <div class="tags"><span class="tag">PHP</span><span class="tag">WordPress</span><span class="tag">WooCommerce</span><span class="tag">MySQL</span></div>
+            <a class="work-link" href="/docker-databases">Docker &amp; Databases ↗</a>
+          </article>
+        </div>
+        <p class="work-note">More projects on the <a href="/cases">case studies page</a>.</p>
+      </div>
+    </section>
+
+    <section class="stack" aria-labelledby="stack-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="pretitle">Tools of the trade</p>
+            <h2 id="stack-title">Tools I use here.</h2>
+          </div>
+        </div>
+        <div class="stack-grid">
+          <div class="stack-item"><span class="status-badge status-core">CORE</span><strong>Lighthouse / PageSpeed</strong></div>
+          <div class="stack-item"><strong>Core Web Vitals</strong></div>
+          <div class="stack-item"><strong>Query profiling</strong></div>
+          <div class="stack-item"><strong>Server logs</strong></div>
+          <div class="stack-item"><strong>PHP</strong></div>
+          <div class="stack-item"><strong>MySQL</strong></div>
+          <div class="stack-item"><strong>Docker</strong></div>
+          <div class="stack-item"><strong>Security checks</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="approach" aria-labelledby="process-title">
+      <div class="wrap approach-grid">
+        <div class="section-head">
+          <p class="pretitle">A straightforward way of working</p>
+          <h2 id="process-title" class="approach-title">How the audit works.</h2>
+          <p class="approach-copy">No big-agency layers or unnecessary process. Direct communication, thoughtful implementation and a focus on getting the job done properly.</p>
+        </div>
+        <div class="steps">
+            <div class="step"><span class="step-num">01</span><div><h3>Scope and access</h3><p>We agree what is in scope. Read-only access to the code, a staging copy or the hosting is usually enough.</p></div></div>
+            <div class="step"><span class="step-num">02</span><div><h3>Measure and review</h3><p>Performance measurement, code and database review, configuration and security checks.</p></div></div>
+            <div class="step"><span class="step-num">03</span><div><h3>Written report</h3><p>Findings ranked by impact and effort, explained in plain language — not a wall of tool output.</p></div></div>
+            <div class="step"><span class="step-num">04</span><div><h3>Speed-up and optimisation</h3><p>If you want, I implement the agreed fixes, or hand the plan to your own team.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-wrap">
+        <div>
+          <p class="pretitle">FAQ</p>
+          <h2 id="faq-title" class="faq-title">Common questions.</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary>How long does an audit take?</summary><p>It depends on the size of the project. After a short look I give a realistic timeframe before starting.</p></details>
+          <details class="faq-item"><summary>Do you need access to production?</summary><p>Usually not. A staging copy or read-only access is safer and enough for most checks.</p></details>
+          <details class="faq-item"><summary>Will the audit change anything on the site?</summary><p>No. The audit only observes and reports. Changes happen afterwards, if you decide to proceed.</p></details>
+          <details class="faq-item"><summary>Can you also implement the fixes?</summary><p>Yes — or I hand over the prioritised plan to your own team or agency.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="related-row" aria-labelledby="related-title">
+      <div class="wrap">
+        <p class="pretitle" id="related-title">Related services</p>
+        <div class="related-tags"><a href="/php-development">PHP development</a><a href="/docker-databases">Docker &amp; Databases</a><a href="/wordpress">WordPress</a></div>
+      </div>
+    </section>
+
+    <section class="socials" aria-labelledby="next-title">
+      <div class="wrap socials-grid">
+        <div class="socials-copy">
+          <p class="pretitle">Next step</p>
+          <h2 id="next-title">Let’s talk about your Technical audit project.</h2>
+          <p>No sales calls, no formal pitches. Share a few lines about the project and you’ll get a clear, practical reply on the next step.</p>
+          <p class="page-cta-btn"><a class="btn btn-primary" href="/#contact">Send an inquiry</a></p>
+        </div>
+        <div class="next-visual" aria-hidden="true">
+          <svg class="ns ns-audit" viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect class="bx" x="50" y="30" width="250" height="200" rx="9"/><path class="ln soft" d="M50 56H300"/><circle class="acc" cx="66" cy="43" r="3.5"/><circle class="dot" cx="80" cy="43" r="3.5"/><circle class="dot" cx="94" cy="43" r="3.5"/><rect class="mut" x="84" y="78" width="180" height="10" rx="5"/><rect class="mut" x="84" y="106" width="130" height="10" rx="5"/><rect class="acc" x="84" y="134" width="100" height="10" rx="5"/><rect class="mut" x="84" y="162" width="160" height="10" rx="5"/><rect class="mut" x="84" y="190" width="120" height="10" rx="5"/><g class="ns-scan"><circle class="accs" cx="0" cy="0" r="22" style="fill:color-mix(in srgb,var(--paper) 55%,transparent)"/><path class="accs" d="M16 16L34 34" style="stroke-width:5;stroke-linecap:round"/></g><circle class="ring-bg" cx="390" cy="110" r="46"/><circle class="ring ns-ring" cx="390" cy="110" r="46"/><path class="accs" style="stroke-width:5;stroke-linecap:round;stroke-linejoin:round" d="M370 110l15 15 28-32"/><path class="ln" d="M330 318H466"/><rect class="mut ns-bar" style="animation-delay:0.0s;transform-origin:352px 318px" x="340" y="250" width="20" height="68" rx="3"/><rect class="mut ns-bar" style="animation-delay:-0.5s;transform-origin:380px 318px" x="368" y="220" width="20" height="98" rx="3"/><rect class="mut ns-bar" style="animation-delay:-1.0s;transform-origin:408px 318px" x="396" y="235" width="20" height="83" rx="3"/><rect class="acc ns-bar" style="animation-delay:-1.5s;transform-origin:436px 318px" x="424" y="190" width="20" height="128" rx="3"/></svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="/"><span>kein<span style="color:var(--accent)">style</span><span style="font-weight:500;color:#8d9586">.dev</span></span></a><small>INDEPENDENT DEVELOPMENT PARTNER © <span id="year">2026</span> KEINSTYLE</small><div class="footer-links"><a href="/php-development">PHP development</a><a href="/docker-databases">Docker &amp; Databases</a><a href="/wordpress">WordPress</a><a href="/">Home</a><a href="/privacy">Privacy</a><a href="mailto:info@keinstyle.dev">Email</a></div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js?v=20261215" defer></script>
+</body>
+</html>

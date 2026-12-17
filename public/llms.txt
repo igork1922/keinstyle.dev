@@ -1,0 +1,30 @@
+# KeinStyle
+
+> Independent development partner for web agencies and businesses (Igor Kolesny). Custom WordPress, WooCommerce, Shopware 6 and PHP development, integrations and long-term support.
+
+## Services
+
+- [Shopware 6](https://keinstyle.dev/shopware6): Independent Shopware 6 developer for agencies and online shops: custom plugins, storefront themes, ERP/PIM integrations, performance and long-term support.
+- [WooCommerce](https://keinstyle.dev/woocommerce): Independent WooCommerce developer: custom checkout and product logic, plugin-free features, third-party integrations, speed optimisation and ongoing support.
+- [WordPress](https://keinstyle.dev/wordpress): Independent WordPress developer for agencies and businesses: custom themes, plugins and blocks, integrations, performance and long-term technical support.
+- [PHP development](https://keinstyle.dev/php-development): Independent PHP developer: custom backend features, REST API integrations, automation, legacy code improvement and technical support for web projects.
+- [Technical audit](https://keinstyle.dev/technical-audit): Independent technical audit of your website or web shop: performance, code quality, security basics and a prioritised action plan to speed up and optimise the project.
+- [HTML / CSS / SCSS](https://keinstyle.dev/html-css-scss): Frontend development with plain HTML, CSS and SCSS: semantic markup, responsive layouts, accessible and fast pages without unnecessary frameworks or plugins.
+- [Automation](https://keinstyle.dev/automation): Custom automation for websites and online shops: scheduled jobs, data sync, notifications, import/export and connected workflows that remove manual work.
+- [AI integration](https://keinstyle.dev/ai-integration): Integrate AI into your website, shop or internal tools: assistants, content and support helpers, data processing and connections between systems — practical use cases, not hype.
+- [AI support](https://keinstyle.dev/ai-support): Build AI-based projects under developer supervision: reviewed code, controlled data access, protection against leaks and security holes, and ongoing oversight.
+- [Docker & Databases](https://keinstyle.dev/docker-databases): Run and test your project in isolated Docker containers, reproduce production environments, try different builds and versions, and tune or migrate databases safely.
+- [React / Vue / Astro](https://keinstyle.dev/react-vue-astro): Build new frontend applications or maintain and modernise existing ones with React, Vue and Astro: components, API-driven interfaces, fast content sites and upgrades.
+
+## Case studies
+
+- [All case studies](https://keinstyle.dev/cases): selected projects in eCommerce, WordPress, PHP, automation, AI integration and infrastructure.
+
+## Legal
+
+- [Privacy Policy](https://keinstyle.dev/privacy): hosting on Cloudflare, email contact, no cookies or trackers.
+
+## Contact
+
+- Email: info@keinstyle.dev
+- Website: https://keinstyle.dev/

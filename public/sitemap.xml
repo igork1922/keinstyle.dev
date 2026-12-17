@@ -1,4 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://keinstyle.dev/</loc></url>
+  <url><loc>https://keinstyle.dev/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://keinstyle.dev/cases</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://keinstyle.dev/shopware6</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://keinstyle.dev/woocommerce</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://keinstyle.dev/wordpress</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://keinstyle.dev/php-development</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://keinstyle.dev/technical-audit</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://keinstyle.dev/html-css-scss</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://keinstyle.dev/automation</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://keinstyle.dev/ai-integration</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://keinstyle.dev/ai-support</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://keinstyle.dev/docker-databases</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://keinstyle.dev/react-vue-astro</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://keinstyle.dev/privacy</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>

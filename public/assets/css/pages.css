@@ -1,0 +1,830 @@
+/* Additions for the service pages and the Case studies block.
+   Loaded AFTER styles.css, uses only its tokens (--accent, --text, --muted, --line ...).
+   styles.css itself is not modified. */
+
+/* ---------- service page hero ---------- */
+.page-hero {
+    padding: 72px 0 24px;
+}
+
+.crumbs {
+    margin-bottom: 26px;
+    color: var(--muted);
+    font: 13px "DM Mono", monospace;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+.crumbs a:hover {
+    color: var(--accent);
+}
+
+.crumbs span {
+    color: var(--text);
+}
+
+.page-hero h1 {
+    max-width: 1000px;
+    margin: 14px 0 24px;
+    font-size: clamp(42px, 6vw, 88px);
+    line-height: 1;
+    letter-spacing: -.05em;
+}
+
+.page-hero .lead {
+    max-width: 720px;
+}
+
+/* ---------- links inside .service .mini (home page) ---------- */
+.service .mini a {
+    color: var(--text);
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent);
+    text-underline-offset: 3px;
+    transition: color .2s ease;
+}
+
+.service .mini a:hover {
+    color: var(--accent);
+}
+
+/* ---------- case study cards ---------- */
+.work-link {
+    display: inline-block;
+    margin-top: 18px;
+    color: var(--accent);
+    font: 13px "DM Mono", monospace;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+.work-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.work-copy h3 a:hover {
+    color: var(--accent);
+}
+
+.work-note {
+    margin: 22px 0 0;
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.work-note a {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+/* ---------- FAQ ---------- */
+.faq-wrap {
+    display: grid;
+    grid-template-columns: minmax(240px, .7fr) minmax(0, 1.3fr);
+    gap: 70px;
+    align-items: start;
+}
+
+.faq-title {
+    margin: 12px 0 0;
+    font-size: clamp(36px, 4.2vw, 58px);
+    line-height: 1.05;
+    letter-spacing: -.05em;
+}
+
+.faq-list {
+    border-top: 1px solid var(--line);
+}
+
+.faq-item {
+    border-bottom: 1px solid var(--line);
+}
+
+.faq-item summary {
+    position: relative;
+    padding: 22px 40px 22px 0;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -.01em;
+    list-style: none;
+    cursor: pointer;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    position: absolute;
+    top: 50%;
+    right: 4px;
+    transform: translateY(-50%);
+    color: var(--accent);
+    font: 22px "DM Mono", monospace;
+    content: "+";
+}
+
+.faq-item[open] summary::after {
+    content: "–";
+}
+
+.faq-item summary:hover {
+    color: var(--accent);
+}
+
+.faq-item p {
+    max-width: 640px;
+    margin: 0 0 22px;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* ---------- small helpers ---------- */
+.page-cta-btn {
+    margin: 6px 0 0;
+}
+
+.footer-links {
+    flex-wrap: wrap;
+}
+
+@media (max-width: 850px) {
+    .page-hero {
+        padding-top: 44px;
+    }
+
+    .faq-wrap {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+}
+
+@media (max-width: 560px) {
+    .page-hero h1 {
+        font-size: 40px;
+    }
+
+    .faq-item summary {
+        font-size: 16px;
+    }
+}
+
+/* six menu items: tighten the nav between the mobile breakpoint and full width */
+@media (min-width: 851px) and (max-width: 1240px) {
+    .nav {
+        gap: 16px;
+    }
+
+    .nav-links {
+        gap: 20px 22px;
+    }
+
+    ul.main-menu {
+        gap: 14px;
+        margin: 0;
+        font-size: 12px;
+    }
+
+    .nav-actions {
+        gap: 14px;
+    }
+
+    .theme-control {
+        gap: 5px;
+    }
+}
+
+/* ---------- "Next step" illustration ---------- */
+.next-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+.ns {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    overflow: visible;
+    --ns-line: color-mix(in srgb, var(--text) 55%, transparent);
+    --ns-soft: color-mix(in srgb, var(--text) 18%, transparent);
+    --ns-fill: color-mix(in srgb, var(--text) 9%, var(--paper));
+    --ns-dot: color-mix(in srgb, var(--text) 16%, transparent);
+}
+
+.ns .bx {
+    fill: var(--panel);
+    stroke: var(--ns-soft);
+    stroke-width: 1.5;
+}
+
+.ns .mut {
+    fill: var(--ns-fill);
+    stroke: var(--ns-soft);
+    stroke-width: 1;
+}
+
+.ns .dot {
+    fill: var(--ns-dot);
+}
+
+.ns .acc {
+    fill: var(--accent);
+}
+
+.ns .fillt {
+    fill: var(--ns-line);
+}
+
+.ns .ln {
+    fill: none;
+    stroke: var(--ns-line);
+    stroke-width: 2;
+    stroke-linecap: round;
+}
+
+.ns .ln.soft {
+    stroke: var(--ns-soft);
+    stroke-width: 1.5;
+}
+
+.ns .ln.dash {
+    stroke: var(--accent);
+    stroke-width: 2.5;
+    stroke-dasharray: 6 8;
+}
+
+.ns .accs {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 2.5;
+}
+
+.ns .gear {
+    fill: none;
+    stroke: var(--ns-line);
+    stroke-width: 10;
+    stroke-dasharray: 8 7.7;
+}
+
+.ns .ring-bg {
+    fill: none;
+    stroke: var(--ns-fill);
+    stroke-width: 10;
+}
+
+.ns .ring {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 10;
+    stroke-linecap: round;
+    stroke-dasharray: 289;
+    transform: rotate(-90deg);
+    transform-origin: 390px 110px;
+}
+
+.ns .glyph {
+    fill: var(--accent);
+    font: 700 38px "DM Mono", monospace;
+}
+
+.ns [class*="ns-"] {
+    transform-box: fill-box;
+}
+
+.ns-slide {
+    animation: ns-slide 6s linear infinite;
+}
+
+.ns-belt {
+    stroke-dasharray: 10 12;
+    animation: ns-dash 1.2s linear infinite;
+}
+
+.ns-flow {
+    animation: ns-dash 1.4s linear infinite;
+}
+
+.ns-pop {
+    transform-origin: center;
+    animation: ns-pop 5s ease-in-out infinite;
+}
+
+.ns-drop {
+    animation: ns-drop 7s ease-out infinite;
+}
+
+.ns-cursor {
+    animation: ns-cursor 7s ease-in-out infinite;
+}
+
+.ns-type {
+    transform-origin: left center;
+    animation: ns-type 6s ease-out infinite;
+}
+
+.ns-blink {
+    animation: ns-blink 1s steps(2) infinite;
+}
+
+.ns-pulse {
+    transform-origin: center;
+    animation: ns-pulse 2.4s ease-in-out infinite;
+}
+
+.ns-w {
+    transform-origin: left center;
+    animation: ns-w 4s ease-in-out infinite alternate;
+}
+
+.ns-spin {
+    animation: ns-spin 10s linear infinite;
+}
+
+.ns-node {
+    animation: ns-node 4s ease-in-out infinite;
+}
+
+.ns-scan {
+    animation: ns-scan 6s ease-in-out infinite;
+}
+
+.ns-ring {
+    animation: ns-ring 5s ease-in-out infinite;
+}
+
+.ns-bar {
+    animation: ns-bar 3.2s ease-in-out infinite alternate;
+}
+
+.ns-stack {
+    animation: ns-stack 8s ease-in infinite;
+}
+
+.ns-orbit {
+    animation: ns-spin 24s linear infinite;
+}
+
+.ns-float {
+    animation: ns-float 5s ease-in-out infinite alternate;
+}
+
+@keyframes ns-dash {
+    to {
+        stroke-dashoffset: -44;
+    }
+}
+
+@keyframes ns-slide {
+    0% {
+        transform: translateX(0);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    78% {
+        transform: translateX(310px);
+        opacity: 1;
+    }
+
+    90%,
+    100% {
+        transform: translateX(340px);
+        opacity: 0;
+    }
+}
+
+@keyframes ns-pop {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+@keyframes ns-drop {
+    0% {
+        opacity: 0;
+        transform: translateY(-16px);
+    }
+
+    12%,
+    80% {
+        opacity: 1;
+        transform: none;
+    }
+
+    92%,
+    100% {
+        opacity: 0;
+    }
+}
+
+@keyframes ns-cursor {
+    0% {
+        transform: translate(120px, 80px);
+    }
+
+    25% {
+        transform: translate(160px, 160px);
+    }
+
+    50% {
+        transform: translate(120px, 250px);
+    }
+
+    75% {
+        transform: translate(300px, 120px);
+    }
+
+    100% {
+        transform: translate(120px, 80px);
+    }
+}
+
+@keyframes ns-type {
+
+    0%,
+    4% {
+        transform: scaleX(0);
+    }
+
+    18%,
+    88% {
+        transform: scaleX(1);
+    }
+
+    100% {
+        transform: scaleX(0);
+    }
+}
+
+@keyframes ns-blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+@keyframes ns-pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.8);
+        opacity: .35;
+    }
+}
+
+@keyframes ns-w {
+    from {
+        transform: scaleX(.7);
+    }
+
+    to {
+        transform: scaleX(1);
+    }
+}
+
+@keyframes ns-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes ns-node {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.22);
+    }
+}
+
+@keyframes ns-scan {
+    0% {
+        transform: translate(120px, 90px);
+    }
+
+    30% {
+        transform: translate(220px, 130px);
+    }
+
+    60% {
+        transform: translate(150px, 175px);
+    }
+
+    100% {
+        transform: translate(120px, 90px);
+    }
+}
+
+@keyframes ns-ring {
+    0% {
+        stroke-dashoffset: 289;
+    }
+
+    45%,
+    85% {
+        stroke-dashoffset: 36;
+    }
+
+    100% {
+        stroke-dashoffset: 289;
+    }
+}
+
+@keyframes ns-bar {
+    from {
+        transform: scaleY(.55);
+    }
+
+    to {
+        transform: scaleY(1);
+    }
+}
+
+@keyframes ns-stack {
+
+    0% {
+        opacity: 0;
+        transform: translateY(-60px);
+    }
+
+    12%,
+    85% {
+        opacity: 1;
+        transform: none;
+    }
+
+    96%,
+    100% {
+        opacity: 0;
+    }
+}
+
+@keyframes ns-float {
+    to {
+        transform: translateY(-10px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ns * {
+        animation: none !important;
+    }
+
+    .ns .ring {
+        stroke-dashoffset: 36;
+    }
+}
+
+/* ---------- related services row ---------- */
+.related-row {
+    padding-top: 0;
+}
+
+.related-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.related-tags a {
+    padding: 10px 14px;
+    border: 1px solid color-mix(in srgb, var(--text) 18%, transparent);
+    border-radius: 7px;
+    background: var(--panel);
+    font: 13px "DM Mono", monospace;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    transition: border-color .2s ease, color .2s ease, transform .2s ease;
+}
+
+.related-tags a:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+a.stack-item {
+    display: block;
+}
+
+@media (max-width: 850px) {
+    .next-visual {
+        order: -1;
+        max-width: 380px;
+        margin: 0 auto;
+    }
+}
+
+/* animations whose transform-origin is given in viewBox pixels */
+.ns .ns-spin,
+.ns .ns-orbit,
+.ns .ns-node,
+.ns .ns-bar,
+.ns .ns-ring,
+.ns .ring {
+    transform-box: view-box;
+}
+
+/* ---------- case cards ---------- */
+.case-card {
+    display: flex;
+    flex-direction: column;
+    padding: 28px;
+    border: 1px solid color-mix(in srgb, var(--text) 12%, transparent);
+    border-radius: 10px;
+    background: var(--panel);
+    transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.case-card[hidden] {
+    display: none;
+}
+
+.case-card:hover {
+    transform: translateY(-4px) !important;
+    border-color: var(--accent);
+    box-shadow: 10px 10px 0 color-mix(in srgb, var(--text) 8%, transparent);
+}
+
+.case-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--accent);
+    font: 13px "DM Mono", monospace;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+.case-num {
+    padding-right: 12px;
+    border-right: 1px solid var(--line);
+}
+
+.case-card h3 {
+    margin: 22px 0 10px;
+    font-size: 24px;
+    letter-spacing: -.02em;
+    line-height: 1.25;
+}
+
+.case-card p {
+    margin: 0 0 20px;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.case-card .tags {
+    margin-top: auto;
+}
+
+.case-card .work-link {
+    align-self: flex-start;
+}
+
+/* ---------- filter chips ---------- */
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: -10px 0 26px;
+}
+
+.chip {
+    padding: 9px 14px;
+    border: 1px solid color-mix(in srgb, var(--text) 18%, transparent);
+    border-radius: 7px;
+    background: var(--panel);
+    color: var(--text);
+    font: 13px "DM Mono", monospace;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: border-color .2s ease, color .2s ease, background .2s ease;
+}
+
+.chip:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.chip[aria-pressed="true"] {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--accent-ink);
+}
+
+.work-all {
+    margin: 26px 0 0;
+}
+
+@media (max-width: 560px) {
+    .case-card {
+        padding: 22px;
+    }
+
+    .case-card h3 {
+        font-size: 21px;
+    }
+}
+
+/* ---------- summary + privacy ---------- */
+.summary {
+    padding: 8px 0 24px;
+}
+
+.summary-text {
+    max-width: 860px;
+    margin: 12px 0 0;
+    font-size: clamp(19px, 2vw, 24px);
+    line-height: 1.55;
+    letter-spacing: -.01em;
+}
+
+.privacy-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.privacy-list .service {
+    min-height: 240px;
+}
+
+.privacy-list .service h3 {
+    margin-top: 40px;
+}
+
+.privacy-list a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.privacy-list code {
+    font: 14px "DM Mono", monospace;
+}
+
+@media (max-width: 560px) {
+    .privacy-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ---------- plain-text legal page ---------- */
+.legal {
+    padding-top: 8px;
+}
+
+.legal-text {
+    max-width: 720px;
+}
+
+.legal-text h2 {
+    margin: 40px 0 10px;
+    font-size: 24px;
+    letter-spacing: -.02em;
+    line-height: 1.25;
+}
+
+.legal-text h2:first-child {
+    margin-top: 0;
+}
+
+.legal-text p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.legal-text a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.legal-text code {
+    font: 14px "DM Mono", monospace;
+}

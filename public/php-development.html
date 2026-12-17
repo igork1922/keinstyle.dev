@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <link rel="canonical" href="https://keinstyle.dev/php-development">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f7f5" />
+  <meta name="description" content="Independent PHP developer: custom backend features, REST API integrations, automation, legacy code improvement and technical support for web projects." />
+  <title>PHP Development — Backend Logic, APIs &amp; Integrations</title>
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="KeinStyle" />
+  <meta property="og:title" content="PHP Development — Backend Logic, APIs &amp; Integrations" />
+  <meta property="og:description" content="Independent PHP developer: custom backend features, REST API integrations, automation, legacy code improvement and technical support for web projects." />
+  <meta property="og:url" content="https://keinstyle.dev/php-development" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/dm-mono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('keinstyle-theme'); } catch (e) {}
+      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var theme = saved === 'light' || saved === 'dark' ? saved : (prefersDark ? 'dark' : 'light');
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261209">
+  <link rel="stylesheet" href="/assets/css/pages.css?v=20261215">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://keinstyle.dev/#website", "url": "https://keinstyle.dev/", "name": "KeinStyle", "inLanguage": "en", "publisher": {"@id": "https://keinstyle.dev/#person"}}, {"@type": "Person", "@id": "https://keinstyle.dev/#person", "name": "Igor Kolesny", "url": "https://keinstyle.dev/", "email": "info@keinstyle.dev", "jobTitle": "Independent development partner", "worksFor": {"@type": "Organization", "name": "KeinStyle", "url": "https://keinstyle.dev/"}, "knowsAbout": ["AI APIs", "AI-assisted workflows", "Access control", "Astro", "CI basics", "CSS", "CSS Grid / Flexbox", "Code review", "Composer", "Core Web Vitals", "Cron & queues", "Docker", "Docker Compose", "Figma designs", "Git", "HTML", "HTML / CSS / SCSS", "JavaScript", "LLM models", "Lighthouse / PageSpeed", "Linux", "Logging & monitoring", "MySQL", "MySQL / MariaDB", "Nginx / Apache", "PHP", "Query profiling", "REST API", "React", "SCSS", "Security checks", "Server logs", "Shopware 6", "Symfony", "Twig", "Vector search", "Vite", "Vite / Sass CLI", "Vue", "Vue (Admin)", "Webhooks", "WooCommerce", "WordPress"], "sameAs": ["https://t.me/kolesny_igor", "https://www.instagram.com/_keinstyle_/"]}, {"@type": "BreadcrumbList", "@id": "https://keinstyle.dev/php-development#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KeinStyle", "item": "https://keinstyle.dev/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://keinstyle.dev/#services"}, {"@type": "ListItem", "position": 3, "name": "PHP development", "item": "https://keinstyle.dev/php-development"}]}, {"@type": "WebPage", "@id": "https://keinstyle.dev/php-development#webpage", "url": "https://keinstyle.dev/php-development", "name": "PHP Development — Backend Logic, APIs & Integrations", "description": "Independent PHP developer: custom backend features, REST API integrations, automation, legacy code improvement and technical support for web projects.", "inLanguage": "en", "isPartOf": {"@id": "https://keinstyle.dev/#website"}, "breadcrumb": {"@id": "https://keinstyle.dev/php-development#breadcrumb"}, "about": {"@id": "https://keinstyle.dev/php-development#service"}, "mainEntity": {"@id": "https://keinstyle.dev/php-development#service"}, "dateModified": "2026-12-17", "author": {"@id": "https://keinstyle.dev/#person"}}, {"@type": "Service", "@id": "https://keinstyle.dev/php-development#service", "name": "PHP Development", "serviceType": "PHP development", "description": "PHP is the server-side language behind WordPress, WooCommerce and Shopware. I build custom backends, APIs, integrations and automation in PHP, and improve legacy code step by step.", "url": "https://keinstyle.dev/php-development", "areaServed": [{"@type": "Place", "name": "Europe"}, {"@type": "Place", "name": "Worldwide"}], "provider": {"@id": "https://keinstyle.dev/#person"}, "audience": {"@type": "Audience", "audienceType": "Web agencies and businesses"}, "keywords": "PHP, Composer, REST API, MySQL, JavaScript, Docker, WordPress, Shopware 6", "hasOfferCatalog": {"@type": "OfferCatalog", "name": "PHP development services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Custom backend features", "description": "Business logic, forms and workflows, admin tools and data handling for websites and online shops."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "API integrations", "description": "REST and webhook connections to third-party and internal systems, with error handling and logging that actually helps."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Automation", "description": "Scheduled jobs, import/export processes and practical workflows that remove manual work."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Legacy improvement", "description": "Reading unfamiliar code, fixing bugs, adding tests where they matter and modernising step by step."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Performance & security", "description": "Profiling, query optimisation and a review of common weak spots such as input handling and sessions."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Technical audit", "description": "A project health check: structure, dependencies, risks and a prioritised list of next steps."}}]}}, {"@type": "FAQPage", "@id": "https://keinstyle.dev/php-development#faq", "isPartOf": {"@id": "https://keinstyle.dev/php-development#webpage"}, "mainEntity": [{"@type": "Question", "name": "Which PHP projects do you take on?", "acceptedAnswer": {"@type": "Answer", "text": "Custom PHP, WordPress, WooCommerce and Shopware work, plus integrations and automation around them."}}, {"@type": "Question", "name": "Can you review our code before we decide what to do?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — a technical audit is a good first step and gives you a clear, prioritised picture."}}, {"@type": "Question", "name": "Do you work with legacy PHP versions?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Compatibility matters; I aim for safe, incremental improvements rather than rewrites for their own sake."}}, {"@type": "Question", "name": "How do we start?", "acceptedAnswer": {"@type": "Answer", "text": "Send a few lines about the project through the contact form. You get a clear, practical reply on the next step — I work mostly async in writing, no sales calls needed."}}]}]}</script>
+</head>
+<body data-theme="light">
+  <script>document.body.dataset.theme = document.documentElement.dataset.theme || 'light';</script>
+
+  <header class="wrap nav">
+    <a class="brand" href="/" aria-label="KeinStyle home">
+      <div class="brand-mark"><svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" class="site-logo"> <style> .site-logo { --logo-accent: var(--accent); } </style> <path d="M34 17C34 26.3888 26.3888 34 17 34C7.61116 34 0 26.3888 0 17C0 7.61116 7.61116 0 17 0C26.3888 0 34 7.61116 34 17Z" fill="var(--logo-accent)"/> <path d="M17.6925 3.63544C17.6925 3.06178 18.1587 2.59241 18.7305 2.63761C24.0134 3.05518 28.4593 6.63357 30.3682 11.5824C30.6161 12.2251 30.1182 12.8848 29.4294 12.8848H26.2792C25.7056 12.8848 25.2405 12.4197 25.2405 11.8461V7.77735C25.2405 7.39557 24.931 7.08607 24.5492 7.08607C24.1674 7.08607 23.858 7.39557 23.858 7.77735V13.2303C23.858 13.804 24.323 14.269 24.8966 14.269H30.2566C30.7584 14.269 31.1924 14.6274 31.2539 15.1255C31.3296 15.739 31.3686 16.3647 31.3686 17C31.3686 24.5867 25.799 30.8034 18.731 31.3623C18.1592 31.4076 17.6925 30.9382 17.6925 30.3646V22.341C17.6925 21.7673 18.1575 21.3023 18.7312 21.3023H22.8147C23.3883 21.3023 23.8534 21.7673 23.8534 22.341V26.3723C23.8534 26.7541 24.1628 27.0636 24.5446 27.0636C24.9264 27.0636 25.2359 26.7541 25.2359 26.3723V21.3046C25.2359 21.3033 25.2369 21.3023 25.2382 21.3023C25.2395 21.3023 25.2405 21.3012 25.2405 21.3V20.6102C25.2405 20.2279 24.9306 19.9181 24.5484 19.9181H18.7312C18.1575 19.9181 17.6925 19.453 17.6925 18.8794V3.63544Z" fill="white"/> <path d="M16.2729 30.3646C16.2729 30.9382 15.8071 31.4076 15.2353 31.3624C13.6014 31.2333 12.0476 30.8018 10.6241 30.121C10.279 29.956 10.0701 29.6013 10.0701 29.2187V22.341C10.0701 21.7673 10.5351 21.3023 11.1088 21.3023H15.2342C15.8079 21.3023 16.2729 21.7673 16.2729 22.341V30.3646Z" fill="white"/> <path d="M16.2729 18.8794C16.2729 19.4531 15.8079 19.9181 15.2342 19.9181H9.72623C9.15257 19.9181 8.68753 20.3831 8.68753 20.9568V26.9862C8.68753 27.8276 7.7517 28.2994 7.1403 27.7214C4.3512 25.0845 2.59674 21.258 2.59674 17C2.59674 12.8512 4.41031 9.07114 7.12616 6.42894C7.73557 5.83606 8.68753 6.30465 8.68753 7.15488V13.5777C8.68753 13.9595 8.99703 14.269 9.37881 14.269C9.7606 14.269 10.0701 13.9595 10.0701 13.5777V5.03706C10.0701 4.63442 10.3018 4.26664 10.6699 4.10346C11.9417 3.53964 13.6527 2.89043 15.2379 2.67248C15.8062 2.59434 16.2729 3.06178 16.2729 3.63544V18.8794Z" fill="white"/> </svg></div>
+      <span>kein<span style="color:var(--accent)">style</span><span style="font-weight:500;color:#8d9586">.dev</span></span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation">
+      <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+
+    <nav class="nav-links" id="main-navigation" aria-label="Main navigation">
+      <ul class="main-menu">
+        <li><a href="/#services">Services</a></li>
+        <li><a href="/#cases">Cases</a></li>
+        <li><a href="/#perspective">Perspective</a></li>
+        <li><a href="/#stack">Expertise</a></li>
+        <li><a href="/#approach">Approach</a></li>
+        <li><a href="/#attitude">Attitude</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="theme-control" aria-label="Color theme">
+          <span class="sun" aria-hidden="true">☀</span>
+          <label class="theme-switch" title="Toggle light or dark theme">
+            <input id="theme-toggle" type="checkbox" role="switch" aria-label="Use dark theme">
+              <span class="theme-switch-track"></span>
+            </label>
+            <span class="moon" aria-hidden="true">☾</span>
+            <button class="theme-auto" id="theme-auto" type="button" aria-pressed="true" title="Follow device appearance">Auto</button>
+        </div>
+
+        <a class="nav-cta" href="/#contact">Let’s talk</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="menu-backdrop" id="menu-backdrop" aria-hidden="true"></div>
+
+  <main id="home" class="main" role="main">
+    <section class="page-hero">
+      <div class="wrap page-hero-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/#services">Services</a> / <span>PHP development</span></nav>
+        <p class="pretitle">Development / PHP</p>
+        <h1>PHP backend work that stays readable and maintainable.</h1>
+        <p class="lead">Custom backend logic, API integrations and automation for web projects — pragmatic PHP with a focus on compatibility and the next person who reads the code.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/#contact">Discuss a project</a>
+          <a class="btn btn-secondary" href="#what">What I can help with</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="summary" aria-label="Summary">
+      <div class="wrap">
+        <p class="pretitle">In short</p>
+        <p class="summary-text">PHP is the server-side language behind WordPress, WooCommerce and Shopware. I build custom backends, APIs, integrations and automation in PHP, and improve legacy code step by step.</p>
+      </div>
+    </section>
+
+    <section class="services" id="what" aria-labelledby="what-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="pretitle">What I do</p>
+            <h2 id="what-title">PHP development work,<br>end to end.</h2>
+          </div>
+          <p class="section-intro">Practical, well-scoped work with direct communication — from a single feature to ongoing development capacity.</p>
+        </div>
+        <div class="services-list">
+          <article class="service"><span class="service-num">01 / PHP DEVELOPMENT</span><h3>Custom backend features</h3><p>Business logic, forms and workflows, admin tools and data handling for websites and online shops.</p></article>
+          <article class="service"><span class="service-num">02 / PHP DEVELOPMENT</span><h3>API integrations</h3><p>REST and webhook connections to third-party and internal systems, with error handling and logging that actually helps.</p></article>
+          <article class="service"><span class="service-num">03 / PHP DEVELOPMENT</span><h3>Automation</h3><p>Scheduled jobs, import/export processes and practical workflows that remove manual work.</p></article>
+          <article class="service"><span class="service-num">04 / PHP DEVELOPMENT</span><h3>Legacy improvement</h3><p>Reading unfamiliar code, fixing bugs, adding tests where they matter and modernising step by step.</p></article>
+          <article class="service"><span class="service-num">05 / PHP DEVELOPMENT</span><h3>Performance &amp; security</h3><p>Profiling, query optimisation and a review of common weak spots such as input handling and sessions.</p></article>
+          <article class="service"><span class="service-num">06 / PHP DEVELOPMENT</span><h3>Technical audit</h3><p>A project health check: structure, dependencies, risks and a prioritised list of next steps.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="attitude" aria-labelledby="fits-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="pretitle">When this fits</p>
+            <h2 id="fits-title">You probably need this if…</h2>
+          </div>
+        </div>
+        <ol class="attitude-list">
+          <li><span>01</span><div><h3>A project needs backend logic that no CMS or plugin provides.</h3></div></li>
+          <li><span>02</span><div><h3>Two systems need to exchange data reliably.</h3></div></li>
+          <li><span>03</span><div><h3>You inherited code nobody wants to touch.</h3></div></li>
+          <li><span>04</span><div><h3>You want an honest outside view on the technical state of a project.</h3></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="work" aria-labelledby="cases-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="pretitle">Selected work</p>
+            <h2 id="cases-title">Related work.</h2>
+          </div>
+          <p class="section-intro">Examples of similar projects I have worked on.</p>
+        </div>
+        <div class="work-grid">
+          <article class="case-card">
+            <div class="case-meta"><span class="case-main">PHP</span></div>
+            <h3>Custom PHP Applications &amp; Backend Systems</h3>
+            <p>Developing custom PHP applications, backend systems and administrative panels, including authentication, registration, data storage, reusable classes, hooks and modular architectures. Building custom business solutions such as prize giveaway systems and specialized management tools.</p>
+            <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">JavaScript</span><span class="tag">REST API</span></div>
+            <a class="work-link" href="/php-development">PHP development ↗</a>
+          </article>
+          <article class="case-card">
+            <div class="case-meta"><span class="case-main">REST API</span></div>
+            <h3>API &amp; Third-party Integrations</h3>
+            <p>Connecting external services with websites and custom applications through API integrations. Implementing data exchange, authentication, automated synchronization and custom communication between independent systems.</p>
+            <div class="tags"><span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">REST API</span><span class="tag">WordPress</span></div>
+            <a class="work-link" href="/php-development">PHP development ↗</a>
+          </article>
+        </div>
+        <p class="work-note">More projects on the <a href="/cases">case studies page</a>.</p>
+      </div>
+    </section>
+
+    <section class="stack" aria-labelledby="stack-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="pretitle">Tools of the trade</p>
+            <h2 id="stack-title">Tools I use here.</h2>
+          </div>
+        </div>
+        <div class="stack-grid">
+          <div class="stack-item"><span class="status-badge status-core">CORE</span><strong>PHP</strong></div>
+          <div class="stack-item"><strong>Composer</strong></div>
+          <div class="stack-item"><strong>REST API</strong></div>
+          <div class="stack-item"><strong>MySQL</strong></div>
+          <div class="stack-item"><strong>JavaScript</strong></div>
+          <div class="stack-item"><strong>Docker</strong></div>
+          <div class="stack-item"><strong>WordPress</strong></div>
+          <div class="stack-item"><strong>Shopware 6</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="approach" aria-labelledby="process-title">
+      <div class="wrap approach-grid">
+        <div class="section-head">
+          <p class="pretitle">A straightforward way of working</p>
+          <h2 id="process-title" class="approach-title">How we would work together.</h2>
+          <p class="approach-copy">No big-agency layers or unnecessary process. Direct communication, thoughtful implementation and a focus on getting the job done properly.</p>
+        </div>
+        <div class="steps">
+            <div class="step"><span class="step-num">01</span><div><h3>Tell me what you need</h3><p>A few lines about the project, the stack and where you are stuck. No formal brief required.</p></div></div>
+            <div class="step"><span class="step-num">02</span><div><h3>Get a clear reply</h3><p>A practical answer on the next step, the sensible level of solution and an honest estimate.</p></div></div>
+            <div class="step"><span class="step-num">03</span><div><h3>Focused implementation</h3><p>I work inside your repository and process, with written updates and trade-offs explained.</p></div></div>
+            <div class="step"><span class="step-num">04</span><div><h3>Handover and support</h3><p>Readable, documented code — and ongoing support if it makes sense for the project.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-wrap">
+        <div>
+          <p class="pretitle">FAQ</p>
+          <h2 id="faq-title" class="faq-title">Common questions.</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary>Which PHP projects do you take on?</summary><p>Custom PHP, WordPress, WooCommerce and Shopware work, plus integrations and automation around them.</p></details>
+          <details class="faq-item"><summary>Can you review our code before we decide what to do?</summary><p>Yes — a technical audit is a good first step and gives you a clear, prioritised picture.</p></details>
+          <details class="faq-item"><summary>Do you work with legacy PHP versions?</summary><p>Yes. Compatibility matters; I aim for safe, incremental improvements rather than rewrites for their own sake.</p></details>
+          <details class="faq-item"><summary>How do we start?</summary><p>Send a few lines about the project through the contact form. You get a clear, practical reply on the next step — I work mostly async in writing, no sales calls needed.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="related-row" aria-labelledby="related-title">
+      <div class="wrap">
+        <p class="pretitle" id="related-title">Related services</p>
+        <div class="related-tags"><a href="/shopware6">Shopware 6</a><a href="/wordpress">WordPress</a></div>
+      </div>
+    </section>
+
+    <section class="socials" aria-labelledby="next-title">
+      <div class="wrap socials-grid">
+        <div class="socials-copy">
+          <p class="pretitle">Next step</p>
+          <h2 id="next-title">Let’s talk about your PHP development project.</h2>
+          <p>No sales calls, no formal pitches. Share a few lines about the project and you’ll get a clear, practical reply on the next step.</p>
+          <p class="page-cta-btn"><a class="btn btn-primary" href="/#contact">Send an inquiry</a></p>
+        </div>
+        <div class="next-visual" aria-hidden="true">
+          <svg class="ns ns-code" viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect class="bx" x="40" y="36" width="290" height="232" rx="9"/><path class="ln soft" d="M40 62H330"/><circle class="acc" cx="56" cy="49" r="3.5"/><circle class="dot" cx="70" cy="49" r="3.5"/><circle class="dot" cx="84" cy="49" r="3.5"/><rect class="ns-type mut" style="animation-delay:0s" x="96" y="82" width="150" height="9" rx="4.5"/><rect class="ns-type mut" style="animation-delay:0.4s" x="96" y="108" width="210" height="9" rx="4.5"/><rect class="ns-type acc" style="animation-delay:0.8s" x="120" y="134" width="130" height="9" rx="4.5"/><rect class="ns-type mut" style="animation-delay:1.2s" x="120" y="160" width="180" height="9" rx="4.5"/><rect class="ns-type mut" style="animation-delay:1.6s" x="96" y="186" width="90" height="9" rx="4.5"/><rect class="ns-type mut" style="animation-delay:2.0s" x="96" y="212" width="200" height="9" rx="4.5"/><rect class="acc ns-blink" x="96" y="242" width="9" height="14" rx="1"/><path class="ln dash ns-flow" d="M330 150H382"/><path class="bx" d="M390 110v100c0 12 24 18 44 18s44-6 44-18V110"/><ellipse class="bx" cx="434" cy="110" rx="44" ry="14"/><path class="ln soft" d="M390 150c0 12 24 18 44 18s44-6 44-18M390 186c0 12 24 18 44 18s44-6 44-18"/><circle class="acc ns-pulse" cx="434" cy="110" r="4"/><text class="glyph" x="170" y="318" text-anchor="middle">{ }</text></svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="/"><span>kein<span style="color:var(--accent)">style</span><span style="font-weight:500;color:#8d9586">.dev</span></span></a><small>INDEPENDENT DEVELOPMENT PARTNER © <span id="year">2026</span> KEINSTYLE</small><div class="footer-links"><a href="/shopware6">Shopware 6</a><a href="/wordpress">WordPress</a><a href="/">Home</a><a href="/privacy">Privacy</a><a href="mailto:info@keinstyle.dev">Email</a></div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js?v=20261215" defer></script>
+</body>
+</html>

@@ -20,6 +20,13 @@
     })();
   </script>
   <link rel="stylesheet" href="assets/css/styles.css?v=20261209">
+  <link rel="stylesheet" href="assets/css/pages.css?v=20261215">
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="KeinStyle" />
+  <meta property="og:title" content="KeinStyle — Independent Development Partner" />
+  <meta property="og:description" content="Independent development partner for web agencies and businesses. Custom WordPress, WooCommerce, Shopware and PHP development, integrations and long-term support." />
+  <meta property="og:url" content="https://keinstyle.dev/" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "KeinStyle", "url": "https://keinstyle.dev/"}, {"@type": "ProfessionalService", "name": "KeinStyle", "url": "https://keinstyle.dev/", "description": "Independent development partner for web agencies and businesses: WordPress, WooCommerce, Shopware 6 and PHP development, integrations and long-term support.", "email": "info@keinstyle.dev", "areaServed": "Worldwide", "founder": {"@type": "Person", "name": "Igor Kolesny"}, "sameAs": ["https://t.me/kolesny_igor", "https://www.instagram.com/_keinstyle_/"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Shopware 6 development", "url": "https://keinstyle.dev/shopware6"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "WooCommerce development", "url": "https://keinstyle.dev/woocommerce"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "WordPress development", "url": "https://keinstyle.dev/wordpress"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "PHP development", "url": "https://keinstyle.dev/php-development"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Technical audit", "url": "https://keinstyle.dev/technical-audit"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "HTML / CSS / SCSS development", "url": "https://keinstyle.dev/html-css-scss"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Automation", "url": "https://keinstyle.dev/automation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI integration", "url": "https://keinstyle.dev/ai-integration"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI support", "url": "https://keinstyle.dev/ai-support"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Docker and database work", "url": "https://keinstyle.dev/docker-databases"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "React / Vue / Astro development", "url": "https://keinstyle.dev/react-vue-astro"}}]}}]}</script>
 </head>
 <body data-theme="light">
   <script>document.body.dataset.theme = document.documentElement.dataset.theme || 'light';</script>
@@ -50,6 +57,8 @@
     <nav class="nav-links" id="main-navigation" aria-label="Main navigation">
       <ul class="main-menu">
         <li><a href="#services">Services</a></li>
+        <li><a href="#cases">Cases</a></li>
+        <li><a href="#perspective">Perspective</a></li>
         <li><a href="#stack">Expertise</a></li>
         <li><a href="#approach">Approach</a></li>
         <li><a href="#attitude">Attitude</a></li>
@@ -752,28 +761,28 @@
       </svg>
     </div>
 
-    <section id="services">
+    <section class="services" id="services" aria-labelledby="services-title">
         <div class="wrap">
         <div class="section-head">
           <div>
             <p class="pretitle">How I can help</p>
-            <h2>Practical solutions.<br>Built for the real world.</h2>
+            <h2 id="services-title">Practical solutions.<br>Built for the real world.</h2>
           </div>
             <p class="section-intro">Whether you need an extra pair of experienced hands or someone to own a technical challenge, I can step in where it matters.</p>
         </div>
-        <div class="services">
+        <div class="services-list">
             <article class="service">
                 <span class="service-num">01 / DEVELOPMENT</span>
                 <h3>Custom web development</h3>
                 <p>Tailored features, theme work, integrations and backend logic — built around the project, not around a pile of unnecessary plugins.</p>
-                <div class="mini">PHP / JavaScript / React / APIs</div>
+                <div class="mini"><a href="/php-development">PHP</a> / <a href="/wordpress">WordPress</a> / JavaScript / React / APIs</div>
             </article>
 
             <article class="service">
                 <span class="service-num">02 / ECOMMERCE</span>
                 <h3>eCommerce engineering</h3>
                 <p>Store customisation, storefront improvements, product data, business rules and integrations for demanding online shops.</p>
-                <div class="mini">WooCommerce / Shopware 6</div>
+                <div class="mini"><a href="/woocommerce">WooCommerce</a> / <a href="/shopware6">Shopware 6</a></div>
             </article>
             
             <article class="service">
@@ -786,7 +795,7 @@
       </div>
     </section>
 
-    <section class="perspective" aria-labelledby="perspective-title">
+    <section class="perspective" id="perspective" aria-labelledby="perspective-title">
       <div class="wrap">
         <div class="section-head">
           <div>
@@ -804,44 +813,101 @@
       </div>
     </section>
 
-    <section class="stack" id="stack">
+    <section class="stack" id="stack" aria-labelledby="stack-title">
         <div class="wrap">
             <div class="section-head">
                 <div>
                     <p class="pretitle">Tools of the trade</p>
-                    <h2>The stack I work with.</h2>
+                    <h2 id="stack-title">The stack I work with.</h2>
                 </div>
                 <p class="section-intro">A practical mix of platforms and technologies for building and maintaining
                     modern websites and online stores.</p>
             </div>
             <div class="stack-grid">
-                <div class="stack-item stack-item-featured">
+                <a class="stack-item stack-item-featured" href="/ai-integration">
                     <span class="status-badge status-new">NEW</span>
                     <strong>AI integration</strong>
                     <span>CONNECTED WORKFLOWS</span>
-                </div>
-                <div class="stack-item stack-item-featured">
+                </a>
+                <a class="stack-item stack-item-featured" href="/ai-support">
                     <span class="status-badge status-new">NEW</span>
                     <strong>AI support</strong>
                     <span>ASSISTED DEVELOPMENT</span>
-                </div>
+                </a>
 
-                <div class="stack-item"><span class="status-badge status-core">CORE</span><strong>PHP</strong><span>BACKEND DEVELOPMENT</span></div>
-                <div class="stack-item"><span class="status-badge status-core">CORE</span><strong>JavaScript</strong><span>INTERACTIVITY & LOGIC</span></div>
-                <div class="stack-item"><strong>React</strong><span>UI & COMPONENTS</span></div>
-                <div class="stack-item"><span class="status-badge status-core">CORE</span><strong>HTML / CSS / SCSS</strong><span>FRONTEND</span></div>
-                <div class="stack-item"><span class="status-badge status-core">CORE</span><strong>WordPress</strong><span>CMS & CUSTOM BUILDS</span></div>
-                <div class="stack-item"><span class="status-badge status-core">CORE</span><strong>WooCommerce</strong><span>ONLINE STORES</span></div>
-                <div class="stack-item"><span class="status-badge status-core">CORE</span><strong>Shopware 6</strong><span>eCOMMERCE PLATFORM</span></div>
-                <div class="stack-item"><strong>Docker & Databases</strong><span>DEVELOPMENT WORKFLOW</span></div>
+                <a class="stack-item" href="/php-development"><span class="status-badge status-core">CORE</span><strong>PHP</strong><span>BACKEND DEVELOPMENT</span></a>
+                <a class="stack-item" href="/react-vue-astro"><span class="status-badge status-core">CORE</span><strong>JavaScript</strong><span>INTERACTIVITY & LOGIC</span></a>
+                <a class="stack-item" href="/react-vue-astro"><strong>React</strong><span>UI & COMPONENTS</span></a>
+                <a class="stack-item" href="/html-css-scss"><span class="status-badge status-core">CORE</span><strong>HTML / CSS / SCSS</strong><span>FRONTEND</span></a>
+                <a class="stack-item" href="/wordpress"><span class="status-badge status-core">CORE</span><strong>WordPress</strong><span>CMS & CUSTOM BUILDS</span></a>
+                <a class="stack-item" href="/woocommerce"><span class="status-badge status-core">CORE</span><strong>WooCommerce</strong><span>ONLINE STORES</span></a>
+                <a class="stack-item" href="/shopware6"><span class="status-badge status-core">CORE</span><strong>Shopware 6</strong><span>eCOMMERCE PLATFORM</span></a>
+                <a class="stack-item" href="/docker-databases"><strong>Docker & Databases</strong><span>DEVELOPMENT WORKFLOW</span></a>
                
-                <div class="stack-item"><span
+                <a class="stack-item" href="/automation"><span
                         class="status-badge status-signature">SIGNATURE</span><strong>Automation</strong><span>PRACTICAL
-                        WORKFLOWS</span></div>
-                <div class="stack-item"><span class="status-badge status-signature">SIGNATURE</span><strong>Technical
-                        audit</strong><span>PROJECT HEALTH CHECK</span></div>
+                        WORKFLOWS</span></a>
+                <a class="stack-item" href="/technical-audit"><span class="status-badge status-signature">SIGNATURE</span><strong>Technical
+                        audit</strong><span>PROJECT HEALTH CHECK</span></a>
             </div>
         </div>
+    </section>
+
+    <section class="work" id="cases" aria-labelledby="cases-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="pretitle">Case studies</p>
+            <h2 id="cases-title">Selected work.<br>Real problems, solved.</h2>
+          </div>
+          <p class="section-intro">A few examples of how I help agencies and businesses with eCommerce, CMS and backend work.</p>
+        </div>
+        <div class="work-grid">
+          <article class="case-card">
+            <div class="case-meta"><span class="case-main">Shopware 6</span></div>
+            <h3>Custom Shopware 6 Development</h3>
+            <p>Developing custom Shopware 6 themes and tailored modules with full configuration and management through the administration panel. Extending core e-commerce functionality, implementing custom business logic and optimizing storefront performance.</p>
+            <div class="tags"><span class="tag">Shopware 6</span><span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">Twig</span><span class="tag">SCSS</span></div>
+              <a class="work-link" href="/shopware6">Shopware 6 ↗</a>
+          </article>
+          <article class="case-card">
+            <div class="case-meta"><span class="case-main">WooCommerce</span></div>
+            <h3>Custom WooCommerce Development</h3>
+            <p>Building WooCommerce stores from scratch, including complete configuration, custom product filters, tailored checkout functionality and specialized pricing and calculation systems designed around specific business requirements.</p>
+            <div class="tags"><span class="tag">WordPress</span><span class="tag">WooCommerce</span><span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">MySQL</span></div>
+              <a class="work-link" href="/woocommerce">WooCommerce ↗</a>
+          </article>
+          <article class="case-card">
+            <div class="case-meta"><span class="case-main">WordPress</span></div>
+            <h3>Custom WordPress Plugins &amp; Core Extensions</h3>
+            <p>Building custom WordPress plugins and modules that extend core functionality, introduce specialized business logic and integrate directly with existing websites. Creating reusable components, custom hooks, admin interfaces and configurable functionality managed through the WordPress dashboard.</p>
+            <div class="tags"><span class="tag">WordPress</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">JavaScript</span></div>
+              <a class="work-link" href="/wordpress">WordPress ↗</a>
+          </article>
+          <article class="case-card">
+            <div class="case-meta"><span class="case-main">Next.js</span></div>
+            <h3>IT Professional Community Platform</h3>
+            <p>Designing and developing a professional platform with specialist profiles, skill directories, portfolios, publishing features and subscription-based functionality.</p>
+            <div class="tags"><span class="tag">TypeScript</span><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">PostgreSQL</span><span class="tag">Supabase</span></div>
+              <a class="work-link" href="/react-vue-astro">React / Vue / Astro ↗</a>
+          </article>
+          <article class="case-card">
+            <div class="case-meta"><span class="case-main">AI Integration</span></div>
+            <h3>AI Integration &amp; Intelligent Automation</h3>
+            <p>Integrating AI capabilities into existing applications and business workflows. Building AI-powered assistants connected to business knowledge bases, automated content and data processing, structured information extraction and intelligent workflows using external AI APIs.</p>
+            <div class="tags"><span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">REST API</span><span class="tag">AI APIs</span><span class="tag">Cloudflare Workers</span></div>
+              <a class="work-link" href="/ai-integration">AI integration ↗</a>
+          </article>
+          <article class="case-card">
+            <div class="case-meta"><span class="case-main">Web Performance</span></div>
+            <h3>Website Performance Optimization</h3>
+            <p>Improving website performance through frontend optimization, efficient asset delivery, caching strategies, code improvements and server-side configuration. Achieving Lighthouse performance scores of up to 98–100 on an independently developed website.</p>
+            <div class="tags"><span class="tag">WordPress</span><span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">CSS</span><span class="tag">Cloudflare</span></div>
+              <a class="work-link" href="/technical-audit">Technical audit ↗</a>
+          </article>
+        </div>
+        <p class="work-all"><a class="btn btn-secondary" href="/cases">All case studies (24)</a></p>
+      </div>
     </section>
 
     <section class="conversation" id="conversation" aria-labelledby="conversation-title">
@@ -1045,11 +1111,11 @@
       </div>
     </section>
 
-    <section id="approach">
+    <section class="approach" id="approach" aria-labelledby="approach-title">
         <div class="wrap approach-grid">
           <div class="section-head">
             <p class="pretitle">A straightforward way of working</p>
-            <h2 class="approach-title">A developer you can plug into your team.</h2>
+            <h2 id="approach-title" class="approach-title">A developer you can plug into your team.</h2>
             <p class="approach-copy">No big-agency layers or unnecessary process. Just direct communication, thoughtful implementation and a focus on getting the job done properly.</p>
           </div>
           <div class="steps">
@@ -1083,7 +1149,7 @@
       </div>
     </section>
 
-    <section id="after" aria-labelledby="after-title">
+    <section class="afterbox" id="after" aria-labelledby="after-title">
       <div class="wrap">
         <div class="section-head">
           <div>
@@ -1101,7 +1167,7 @@
       </div>
     </section>
 
-    <section class="contact" id="contact">
+    <section class="contact" id="contact" aria-labelledby="contact-title">
         <svg xmlns="http://www.w3.org/2000/svg" class="lh-scene contact-visual" aria-hidden="true" viewBox="0 0 1672 650" xmlns:c2pa="http://c2pa.org/manifest">
           <style>
               :where(.lh-scene) {
@@ -2574,34 +2640,16 @@
         <div class="wrap">
           <div class="contact-box">
               <div>
-                  <p class="pretitle">Have a project in mind?</p>
-                  <h2>Let’s make the technical side easier.</h2>
-                  <p>Need help with an existing project, a custom feature or ongoing development? Tell me what you’re working
+                    <p class="pretitle">Have a project in mind?</p>
+                    <h2 id="contact-title">Let’s make the technical side easier.</h2>
+                    <p>Need help with an existing project, a custom feature or ongoing development? Tell me what you’re working
                       on and where you need support.</p>
-              </div>
-              <div class="contact-action">
-                  <p class="form-status" id="contact-form-status" role="status" aria-live="polite" hidden></p>
-                  <form class="contact-form" id="contact-form" action="/api/contact" method="post">
-                      <input type="hidden" name="contact_form" value="1">
-                
-                      <div class="form-honeypot" aria-hidden="true"><label for="contact-website">Leave this field
-                              empty</label><input id="contact-website" type="text" name="website" tabindex="-1"
-                              autocomplete="off"></div>
-                      <div><label for="contact-name">Name <span style="color:#7f887b">(optional)</span></label><input
-                              id="contact-name" name="name" type="text" autocomplete="name" maxlength="120"
-                              placeholder="Your name"></div>
-                      <div><label for="contact-email">Email</label><input id="contact-email" name="email" type="email"
-                              autocomplete="email" maxlength="254" required placeholder="you@example.com"></div>
-                      <div><label for="contact-message">What do you need help with?</label><textarea id="contact-message"
-                              name="message" required maxlength="10000"
-                              placeholder="A few details about your project..."></textarea></div>
-                      <button class="btn btn-primary" type="submit">Send inquiry</button>
-                      <p class="footnote">Direct contact. No sales funnel.</p>
-                  </form>
+                    <a href="mailto:info@keinstyle.dev?subject=New%20project%20inquiry%20-%20KeinStyle&amp;body=Name%3A%0A%0AWhat%20do%20you%20need%20help%20with%3F%0A" class="btn btn-primary">Send inquiry</a>
               </div>
           </div>
       </div>
     </section>
+
     <section class="socials" id="socials" aria-labelledby="socials-title">
       <div class="wrap socials-grid">
         <div class="socials-copy">
@@ -2610,9 +2658,9 @@
           <p>Add me where you already spend time. It is the easiest way to keep in touch, follow the work and never lose the thread.</p>
         </div>
         <nav class="socials-links" aria-label="Social profiles">
-          <a href="https://t.me/kolesny_igor" target="_blank" rel="noopener noreferrer"><span>01</span><strong>Telegram</strong><b aria-hidden="true">↗</b></a>
-          <a href="https://www.instagram.com/_keinstyle_/" target="_blank" rel="noopener noreferrer"><span>02</span><strong>Instagram</strong><b aria-hidden="true">↗</b></a>
-          <a href="mailto:info@keinstyle.dev"><span>06</span><strong>Email</strong><b aria-hidden="true">↗</b></a>
+            <a href="https://www.linkedin.com/in/igor-kolesny-946a99192/" target="_blank" rel="noopener noreferrer"><strong>LinkedIn</strong><b aria-hidden="true">↗</b></a>
+            <a href="https://t.me/kolesny_igor" target="_blank" rel="noopener noreferrer"><strong>Telegram</strong><b aria-hidden="true">↗</b></a>
+          <a href="mailto:info@keinstyle.dev"><strong>Email</strong><b aria-hidden="true">↗</b></a>
         </nav>
       </div>
     </section>
@@ -2620,25 +2668,9 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <a class="brand" href="#home"><span>kein<span style="color:var(--accent)">style</span><span style="font-weight:500;color:#8d9586">.dev</span></span></a><small>INDEPENDENT DEVELOPMENT PARTNER © <span id="year">2026</span> KEINSTYLE</small><div class="footer-links"><a href="#home">Back to top</a><a href="mailto:info@keinstyle.dev">Email</a></div>
+      <a class="brand" href="#home"><span>kein<span style="color:var(--accent)">style</span><span style="font-weight:500;color:#8d9586">.dev</span></span></a><small>INDEPENDENT DEVELOPMENT PARTNER © <span id="year">2026</span> KEINSTYLE</small><div class="footer-links"><a href="/shopware6">Shopware 6</a><a href="/woocommerce">WooCommerce</a><a href="/wordpress">WordPress</a><a href="/php-development">PHP</a><a href="/privacy">Privacy</a><a href="#home">Back to top</a><a href="mailto:info@keinstyle.dev">Email</a></div>
     </div>
   </footer>
-
-  <!-- <div class="case-modal" id="case-modal" role="dialog" aria-modal="true" aria-labelledby="case-modal-title" aria-hidden="true">
-    <div class="case-modal-backdrop" data-modal-close></div>
-    <div class="case-modal-panel" role="document">
-      <button class="case-modal-close" type="button" aria-label="Close case study" data-modal-close>
-        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
-      </button>
-      <div class="case-modal-image"><img id="case-modal-image" src="" alt=""></div>
-      <div class="case-modal-copy">
-        <p class="pretitle">Project detail</p>
-        <h2 id="case-modal-title"></h2>
-        <p id="case-modal-description"></p>
-        <p class="case-modal-stack"><span>Stack</span><strong id="case-modal-stack"></strong></p>
-      </div>
-    </div>
-  </div> -->
 
   <script>
     const themeToggle = document.getElementById('theme-toggle');
@@ -2688,7 +2720,7 @@
 
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    const revealTargets = document.querySelectorAll('.hero, .section-head, .service, .perspective-item, .conversation-grid, .case-study-head, .case-study-layout, .quote-block-inner, .attitude-list li, .step, .stack-item, .after-row, .socials-grid, .contact-box');
+    const revealTargets = document.querySelectorAll('.hero, .section-head, .service, .perspective-item, .conversation-grid, .case-study-head, .case-study-layout, .quote-block-inner, .attitude-list li, .step, .stack-item, .after-row, .socials-grid, .contact-box, .work-card, .case-card');
     revealTargets.forEach((element) => element.classList.add('reveal'));
     if ('IntersectionObserver' in window) {
       const revealObserver = new IntersectionObserver((entries, observer) => {

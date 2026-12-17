@@ -508,7 +508,7 @@ section {
     color: var(--accent);
 }
 
-.services {
+.services-list {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 12px;
@@ -1382,9 +1382,9 @@ body.modal-open {
 }
 
 .socials-links a {
-    display: grid;
-    grid-template-columns: 42px minmax(0, 1fr) 24px;
+    display: flex;
     align-items: center;
+    justify-content: space-between;
     min-height: 68px;
     border-bottom: 1px solid var(--line);
     transition: padding-left .25s ease, background-color .25s ease, color .25s ease;
@@ -1625,7 +1625,20 @@ body[data-theme="dark"] .contact-box {
 .contact-box>div:first-child {
     min-width: 0;
     flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
 }
+
+.contact-box>div:first-child p {
+    margin-bottom: 30px;
+}
+
+/* .contact-box>div:first-child {
+    min-width: 0;
+    flex: 1;
+} */
 
 .contact h2 {
     max-width: 730px;
@@ -1645,6 +1658,7 @@ body[data-theme="dark"] .contact-box {
 .contact .pretitle {
     color: inherit;
     opacity: .75;
+    margin-bottom: 0 !important;
 }
 
 .contact-action {
@@ -2164,7 +2178,7 @@ body.menu-open {
         max-width: 100%;
     }
 
-    .services {
+    .services-list {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
@@ -2451,7 +2465,7 @@ body.menu-open {
         grid-column: 2;
     }
 
-    .services,
+    .services-list,
     .stack-grid {
         grid-template-columns: 1fr;
     }
